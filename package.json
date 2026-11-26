@@ -1,0 +1,20 @@
+{
+  "name": "hanzi-path",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Mandarin Chinese learning web app: spaced-repetition flashcards, quizzes, listening, speaking practice and dialogues. Static site, no build step.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "python3 -m http.server 8000",
+    "test": "node --test \"tests/**/*.test.mjs\"",
+    "audio": "node tools/generate-audio.mjs",
+    "glossary": "python3 tools/build-glossary.py"
+  },
+  "devDependencies": {
+    "@elevenlabs/elevenlabs-js": "^2.79.0"
+  }
+}

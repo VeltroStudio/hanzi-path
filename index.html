@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Hanzi Path · Learn Mandarin Chinese</title>
+  <meta name="description" content="Learn Mandarin with spaced-repetition flashcards, quizzes, listening drills, speaking practice and dialogues. HSK 1–3 plus engineering, business and data analytics vocabulary.">
+  <meta name="theme-color" content="#f5f7f6">
+  <!-- Link previews (LinkedIn, Slack, messaging apps) -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Hanzi Path · Learn Mandarin Chinese">
+  <meta property="og:description" content="Spaced-repetition flashcards, native audio, listening and speaking practice, and vocabulary for engineering, business and data analytics.">
+  <meta name="author" content="Veltro Studio">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23c8312f'/%3E%3Ctext x='32' y='45' font-size='38' text-anchor='middle' fill='white' font-family='sans-serif'%3E学%3C/text%3E%3C/svg%3E">
+
+  <!-- Apply the saved theme before first paint so dark mode never flashes white. -->
+  <script>
+    try {
+      var saved = JSON.parse(localStorage.getItem('hanzi-path:v1') || '{}').settings || {};
+      var theme = saved.theme || 'system';
+      if (theme === 'system') theme = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = theme;
+    } catch (e) { /* storage blocked: CSS falls back to the light theme */ }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <!-- Fonts load without blocking the first paint: system fonts show first, then swap in. -->
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap" media="print" onload="this.media='all'">
+  <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;700&display=swap"></noscript>
+  <!-- Start downloading the data the first screen needs, in parallel with the scripts. -->
+  <link rel="preload" href="data/glossary.json" as="fetch" crossorigin>
+  <link rel="preload" href="data/translations.json" as="fetch" crossorigin>
+  <link rel="stylesheet" href="css/styles.css">
+  <script type="module" src="js/app.js"></script>
+</head>
+<body>
+  <!-- Icon sprite: referenced with <svg><use href="#i-name"></use></svg> -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none">
+    <symbol id="i-home" viewBox="0 0 24 24"><path d="M3 10.5 12 3l9 7.5"/><path d="M5 9.5V21h14V9.5"/><path d="M9.5 21v-6h5v6"/></symbol>
+    <symbol id="i-cards" viewBox="0 0 24 24"><rect x="3" y="7" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></symbol>
+    <symbol id="i-quiz" viewBox="0 0 24 24"><path d="m9 11 3 3 8-8"/><path d="M20 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></symbol>
+    <symbol id="i-headphones" viewBox="0 0 24 24"><path d="M3 18v-6a9 9 0 0 1 18 0v6"/><path d="M21 19a2 2 0 0 1-2 2h-1a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2h3zM3 19a2 2 0 0 0 2 2h1a2 2 0 0 0 2-2v-3a2 2 0 0 0-2-2H3z"/></symbol>
+    <symbol id="i-mic" viewBox="0 0 24 24"><rect x="9" y="2" width="6" height="12" rx="3"/><path d="M19 10v1a7 7 0 0 1-14 0v-1"/><path d="M12 18v4"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></symbol>
+    <symbol id="i-settings" viewBox="0 0 24 24"><path d="M4 6h10M18 6h2M4 12h4M12 12h8M4 18h12"/><circle cx="16" cy="6" r="2"/><circle cx="10" cy="12" r="2"/><circle cx="18" cy="18" r="2"/></symbol>
+    <symbol id="i-sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"/></symbol>
+    <symbol id="i-moon" viewBox="0 0 24 24"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></symbol>
+    <symbol id="i-volume" viewBox="0 0 24 24"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.54 8.46a5 5 0 0 1 0 7.07M19.07 4.93a10 10 0 0 1 0 14.14"/></symbol>
+    <symbol id="i-flame" viewBox="0 0 24 24"><path d="M8.5 14.5A2.5 2.5 0 0 0 11 12c0-1.38-.5-2-1-3-1.07-2.14-.22-4.05 2-6 .5 2.5 2 4.9 4 6.5 2 1.6 3 3.5 3 5.5a7 7 0 1 1-14 0c0-1.15.43-2.29 1-3a2.5 2.5 0 0 0 2.5 2.5z"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20V3H6.5A2.5 2.5 0 0 0 4 5.5z"/><path d="M4 19.5A2.5 2.5 0 0 0 6.5 22H20v-5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="m12 2 3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01z"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-target" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M7 4.5v15l12-7.5z"/></symbol>
+    <symbol id="i-stop" viewBox="0 0 24 24"><rect x="6" y="6" width="12" height="12" rx="1.5"/></symbol>
+    <symbol id="i-arrow-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5M11 6l-6 6 6 6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 16v-4M12 8h.01"/></symbol>
+    <symbol id="i-download" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m7 10 5 5 5-5M12 15V3"/></symbol>
+    <symbol id="i-upload" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><path d="m17 8-5-5-5 5M12 3v12"/></symbol>
+    <symbol id="i-trash" viewBox="0 0 24 24"><path d="M3 6h18M8 6V4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2M19 6l-1 14a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2L5 6"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="app">
+    <!-- Desktop sidebar -->
+    <aside class="sidebar">
+      <a class="brand" href="#/">
+        <span class="brand__mark" lang="zh-CN" aria-hidden="true">学</span>
+        <span class="brand__name">Hanzi Path</span>
+      </a>
+      <nav class="nav" aria-label="Main">
+        <a href="#/" data-nav=""><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg>Dashboard</a>
+        <a href="#/cards" data-nav="cards"><svg class="icon" aria-hidden="true"><use href="#i-cards"></use></svg>Flashcards<span class="nav__badge" data-due-badge hidden></span></a>
+        <a href="#/quiz" data-nav="quiz"><svg class="icon" aria-hidden="true"><use href="#i-quiz"></use></svg>Quiz</a>
+        <a href="#/listen" data-nav="listen"><svg class="icon" aria-hidden="true"><use href="#i-headphones"></use></svg>Listening</a>
+        <a href="#/speak" data-nav="speak"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg>Speaking</a>
+        <a href="#/talk" data-nav="talk"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg>Conversation</a>
+        <a href="#/settings" data-nav="settings"><svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>Settings</a>
+      </nav>
+      <div class="sidebar__foot">
+        <p>Progress is saved in this browser.</p>
+        <p>A <a href="https://github.com/VeltroStudio" target="_blank" rel="noopener">Veltro Studio</a> project</p>
+      </div>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <a class="brand brand--compact" href="#/">
+          <span class="brand__mark" lang="zh-CN" aria-hidden="true">学</span>
+          <span class="brand__name">Hanzi Path</span>
+        </a>
+        <div class="topbar__actions">
+          <span class="streak-badge" title="Study streak">
+            <svg class="icon" aria-hidden="true"><use href="#i-flame"></use></svg>
+            <span id="streak-count">0</span>
+            <span class="visually-hidden">day streak</span>
+          </span>
+          <button type="button" class="icon-btn" id="theme-toggle" aria-label="Toggle dark mode">
+            <svg class="icon icon--sun" aria-hidden="true"><use href="#i-sun"></use></svg>
+            <svg class="icon icon--moon" aria-hidden="true"><use href="#i-moon"></use></svg>
+          </button>
+          <a class="icon-btn topbar__settings" href="#/settings" aria-label="Settings" data-nav="settings">
+            <svg class="icon" aria-hidden="true"><use href="#i-settings"></use></svg>
+          </a>
+        </div>
+      </header>
+
+      <main id="main" class="main" tabindex="-1">
+        <noscript><p class="notice">Hanzi Path needs JavaScript to run.</p></noscript>
+      </main>
+    </div>
+  </div>
+
+  <!-- Mobile tab bar: five destinations (UI/UX Pro Max: bottom nav ≤ 5). Listening lives inside Quiz. -->
+  <nav class="tabbar" aria-label="Main">
+    <a href="#/" data-nav=""><svg class="icon" aria-hidden="true"><use href="#i-home"></use></svg><span>Home</span></a>
+    <a href="#/cards" data-nav="cards"><svg class="icon" aria-hidden="true"><use href="#i-cards"></use></svg><span>Cards</span><span class="nav__badge" data-due-badge hidden></span></a>
+    <a href="#/quiz" data-nav="quiz"><svg class="icon" aria-hidden="true"><use href="#i-quiz"></use></svg><span>Quiz</span></a>
+    <a href="#/speak" data-nav="speak"><svg class="icon" aria-hidden="true"><use href="#i-mic"></use></svg><span>Speak</span></a>
+    <a href="#/talk" data-nav="talk"><svg class="icon" aria-hidden="true"><use href="#i-chat"></use></svg><span>Talk</span></a>
+  </nav>
+
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

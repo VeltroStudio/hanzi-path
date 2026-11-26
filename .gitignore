@@ -1,0 +1,33 @@
+# Secrets: API keys for the build tools (written by `npx @elevenlabs/cli onboard init`)
+.env
+.env.*
+!.env.example
+
+# Dependencies for the tools/ scripts
+node_modules/
+
+# Python (tools/build-glossary.py)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Build and deploy output
+_site/
+dist/
+
+# Logs
+*.log
+npm-debug.log*
+
+# Editors and operating systems
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Taste skill working files for the product page (browser profiles, check screenshots)
+about/.taste-skill/
+about/shots/

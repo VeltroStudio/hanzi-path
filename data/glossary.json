@@ -1,0 +1,5604 @@
+{
+ "version": 1,
+ "about": "Word and sentence translations for Hanzi Path tooltips. Edit freely; see tools/build-glossary.py.",
+ "sources": [
+  "Hanzi Path decks (js/data/vocabulary.js)",
+  "complete-hsk-vocabulary by drkameleon (MIT) for HSK 2.0 levels",
+  "CC-CEDICT (CC BY-SA 4.0, https://cc-cedict.org) for other definitions"
+ ],
+ "words": {
+  "一": {
+   "pinyin": "yī",
+   "en": "one; single; a (article)",
+   "hsk": 1
+  },
+  "一下": {
+   "pinyin": "yīxià",
+   "en": "(used after a verb) give it a go; to do; one time"
+  },
+  "一会儿": {
+   "pinyin": "yīhuìr",
+   "en": "a moment; a while; in a moment",
+   "hsk": 3
+  },
+  "一共": {
+   "pinyin": "yīgòng",
+   "en": "altogether",
+   "hsk": 3
+  },
+  "一定": {
+   "pinyin": "yīdìng",
+   "en": "surely; certainly; necessarily",
+   "hsk": 3
+  },
+  "一家": {
+   "pinyin": "yījiā",
+   "en": "the whole family; the same family; the family ..."
+  },
+  "一样": {
+   "pinyin": "yīyàng",
+   "en": "same; like; equal to",
+   "hsk": 3
+  },
+  "一点儿": {
+   "pinyin": "yìdiǎnr",
+   "en": "a little; a bit"
+  },
+  "一百万": {
+   "pinyin": "yībǎiwàn",
+   "en": "1,000,000 (number)"
+  },
+  "一百八十": {
+   "pinyin": "yībǎibāshí",
+   "en": "180 (number)"
+  },
+  "一直": {
+   "pinyin": "yīzhí",
+   "en": "straight (in a straight line); continuously; always",
+   "hsk": 3
+  },
+  "一般": {
+   "pinyin": "yībān",
+   "en": "same; ordinary; so-so",
+   "hsk": 3
+  },
+  "一起": {
+   "pinyin": "yìqǐ",
+   "en": "together",
+   "hsk": 2
+  },
+  "一边": {
+   "pinyin": "yībiān",
+   "en": "one side; either side; on the one hand",
+   "hsk": 3
+  },
+  "七": {
+   "pinyin": "qī",
+   "en": "seven; 7",
+   "hsk": 1
+  },
+  "万": {
+   "pinyin": "wàn",
+   "en": "ten thousand; a great number",
+   "hsk": 3
+  },
+  "丈夫": {
+   "pinyin": "zhàngfu",
+   "en": "husband",
+   "hsk": 2
+  },
+  "三": {
+   "pinyin": "sān",
+   "en": "three; 3",
+   "hsk": 1
+  },
+  "三十五": {
+   "pinyin": "sānshíwǔ",
+   "en": "35 (number)"
+  },
+  "上": {
+   "pinyin": "shàng",
+   "en": "(bound form) up; upper; above",
+   "hsk": 1
+  },
+  "上个月": {
+   "pinyin": "shànggèyuè",
+   "en": "last month"
+  },
+  "上升": {
+   "pinyin": "shàngshēng",
+   "en": "to rise; to go up; to ascend"
+  },
+  "上午": {
+   "pinyin": "shàngwǔ",
+   "en": "morning",
+   "hsk": 1
+  },
+  "上海": {
+   "pinyin": "Shànghǎi",
+   "en": "Shanghai municipality"
+  },
+  "上班": {
+   "pinyin": "shàngbān",
+   "en": "to go to work; to be on duty; to start work",
+   "hsk": 2
+  },
+  "上线": {
+   "pinyin": "shàngxiàn",
+   "en": "to go online; to put sth online"
+  },
+  "上网": {
+   "pinyin": "shàngwǎng",
+   "en": "to go online; to connect to the Internet",
+   "hsk": 3
+  },
+  "下": {
+   "pinyin": "xià",
+   "en": "down; downwards; below",
+   "hsk": 1
+  },
+  "下个月": {
+   "pinyin": "xiàgèyuè",
+   "en": "next month"
+  },
+  "下午": {
+   "pinyin": "xiàwǔ",
+   "en": "afternoon; p.m.",
+   "hsk": 1
+  },
+  "下周": {
+   "pinyin": "xiàzhōu",
+   "en": "next week"
+  },
+  "下雨": {
+   "pinyin": "xiàyǔ",
+   "en": "to rain",
+   "hsk": 1
+  },
+  "不": {
+   "pinyin": "bù",
+   "en": "not; no",
+   "hsk": 1
+  },
+  "不够": {
+   "pinyin": "bùgòu",
+   "en": "not enough; insufficient; inadequate"
+  },
+  "不客气": {
+   "pinyin": "bùkèqi",
+   "en": "you're welcome; don't mention it; impolite",
+   "hsk": 1
+  },
+  "不能": {
+   "pinyin": "bùnéng",
+   "en": "cannot; must not; should not"
+  },
+  "世界": {
+   "pinyin": "shìjiè",
+   "en": "world",
+   "hsk": 3
+  },
+  "东": {
+   "pinyin": "dōng",
+   "en": "east; host; landlord",
+   "hsk": 3
+  },
+  "东西": {
+   "pinyin": "dōngxī",
+   "en": "east and west",
+   "hsk": 1
+  },
+  "两": {
+   "pinyin": "liǎng",
+   "en": "two (before a measure word)",
+   "hsk": 2
+  },
+  "两百": {
+   "pinyin": "liǎngbǎi",
+   "en": "200 (number)"
+  },
+  "个": {
+   "pinyin": "gè",
+   "en": "(general measure word)",
+   "hsk": 1
+  },
+  "中午": {
+   "pinyin": "zhōngwǔ",
+   "en": "noon; midday",
+   "hsk": 1
+  },
+  "中国": {
+   "pinyin": "Zhōngguó",
+   "en": "China",
+   "hsk": 1
+  },
+  "中文": {
+   "pinyin": "Zhōngwén",
+   "en": "Chinese language",
+   "hsk": 4
+  },
+  "中间": {
+   "pinyin": "zhōngjiān",
+   "en": "the middle; the inside; in the middle",
+   "hsk": 3
+  },
+  "为": {
+   "pinyin": "wéi",
+   "en": "as (in the capacity of); to take sth as; to act as",
+   "hsk": 2
+  },
+  "为了": {
+   "pinyin": "wèile",
+   "en": "for; for the purpose of; in order to",
+   "hsk": 3
+  },
+  "为什么": {
+   "pinyin": "wèishénme",
+   "en": "why?; for what reason?",
+   "hsk": 3
+  },
+  "主要": {
+   "pinyin": "zhǔyào",
+   "en": "main; principal; major",
+   "hsk": 3
+  },
+  "举行": {
+   "pinyin": "jǔxíng",
+   "en": "to hold (a meeting, ceremony etc)",
+   "hsk": 3
+  },
+  "久": {
+   "pinyin": "jiǔ",
+   "en": "(long) time; (long) duration of time",
+   "hsk": 3
+  },
+  "九": {
+   "pinyin": "jiǔ",
+   "en": "nine; 9",
+   "hsk": 1
+  },
+  "也": {
+   "pinyin": "yě",
+   "en": "(adverb) also; both ... and ... (before predicates only)",
+   "hsk": 2
+  },
+  "习惯": {
+   "pinyin": "xíguàn",
+   "en": "habit; to be used to",
+   "hsk": 3
+  },
+  "书": {
+   "pinyin": "shū",
+   "en": "book; letter; document",
+   "hsk": 1
+  },
+  "买": {
+   "pinyin": "mǎi",
+   "en": "to buy; to purchase",
+   "hsk": 1
+  },
+  "了": {
+   "pinyin": "le",
+   "en": "(particle: completed action or change)",
+   "hsk": 1
+  },
+  "了解": {
+   "pinyin": "liǎojiě",
+   "en": "to understand; to realize; to find out",
+   "hsk": 3
+  },
+  "事情": {
+   "pinyin": "shìqing",
+   "en": "affair; matter; thing",
+   "hsk": 2
+  },
+  "二": {
+   "pinyin": "èr",
+   "en": "two; 2; (Beijing dialect) stupid",
+   "hsk": 1
+  },
+  "云": {
+   "pinyin": "yún",
+   "en": "(classical) to say",
+   "hsk": 3
+  },
+  "五": {
+   "pinyin": "wǔ",
+   "en": "five; 5",
+   "hsk": 1
+  },
+  "些": {
+   "pinyin": "xiē",
+   "en": "some, a few, several",
+   "hsk": 1
+  },
+  "交": {
+   "pinyin": "jiāo",
+   "en": "to hand over; to deliver; to pay (money)",
+   "hsk": 4
+  },
+  "人": {
+   "pinyin": "rén",
+   "en": "person; people",
+   "hsk": 1
+  },
+  "什么": {
+   "pinyin": "shénme",
+   "en": "what",
+   "hsk": 1
+  },
+  "今天": {
+   "pinyin": "jīntiān",
+   "en": "today",
+   "hsk": 1
+  },
+  "今年": {
+   "pinyin": "jīnnián",
+   "en": "this year"
+  },
+  "介绍": {
+   "pinyin": "jièshào",
+   "en": "to introduce",
+   "hsk": 2
+  },
+  "从": {
+   "pinyin": "cóng",
+   "en": "from; through; via",
+   "hsk": 2
+  },
+  "他": {
+   "pinyin": "tā",
+   "en": "he; him",
+   "hsk": 1
+  },
+  "他们": {
+   "pinyin": "tāmen",
+   "en": "they"
+  },
+  "代码": {
+   "pinyin": "dàimǎ",
+   "en": "code (source code)",
+   "topic": "Engineering"
+  },
+  "以为": {
+   "pinyin": "yǐwéi",
+   "en": "to think",
+   "hsk": 3
+  },
+  "以前": {
+   "pinyin": "yǐqián",
+   "en": "before; formerly; previous",
+   "hsk": 3
+  },
+  "以后": {
+   "pinyin": "yǐhòu",
+   "en": "after; later; afterwards",
+   "hsk": 3
+  },
+  "仪表盘": {
+   "pinyin": "yíbiǎopán",
+   "en": "dashboard",
+   "topic": "Data Analytics"
+  },
+  "件": {
+   "pinyin": "jiàn",
+   "en": "item; component; classifier for events, things, clothes etc",
+   "hsk": 2
+  },
+  "价格": {
+   "pinyin": "jiàgé",
+   "en": "price",
+   "topic": "Business",
+   "hsk": 4
+  },
+  "休息": {
+   "pinyin": "xiūxi",
+   "en": "rest; to rest",
+   "hsk": 2
+  },
+  "会": {
+   "pinyin": "huì",
+   "en": "can; to have the skill; to know how to",
+   "hsk": 1
+  },
+  "会议": {
+   "pinyin": "huìyì",
+   "en": "meeting; conference",
+   "hsk": 3
+  },
+  "会议室": {
+   "pinyin": "huìyìshì",
+   "en": "meeting room",
+   "topic": "Business"
+  },
+  "伞": {
+   "pinyin": "sǎn",
+   "en": "umbrella; parasol",
+   "hsk": 3
+  },
+  "但是": {
+   "pinyin": "dànshì",
+   "en": "but; however",
+   "hsk": 2
+  },
+  "位": {
+   "pinyin": "wèi",
+   "en": "position; location; place",
+   "hsk": 3
+  },
+  "低": {
+   "pinyin": "dī",
+   "en": "low; beneath; to lower (one's head)",
+   "hsk": 3
+  },
+  "住": {
+   "pinyin": "zhù",
+   "en": "to live; to dwell; to stay",
+   "hsk": 1
+  },
+  "体育": {
+   "pinyin": "tǐyù",
+   "en": "sports; physical education",
+   "hsk": 3
+  },
+  "作业": {
+   "pinyin": "zuòyè",
+   "en": "school assignment; homework; work",
+   "hsk": 3
+  },
+  "作用": {
+   "pinyin": "zuòyòng",
+   "en": "to act on; to affect; action",
+   "hsk": 3
+  },
+  "你": {
+   "pinyin": "nǐ",
+   "en": "you",
+   "hsk": 1
+  },
+  "你好": {
+   "pinyin": "nǐ hǎo",
+   "en": "hello",
+   "hsk": 1
+  },
+  "使": {
+   "pinyin": "shǐ",
+   "en": "to make; to cause; to enable",
+   "hsk": 3
+  },
+  "便宜": {
+   "pinyin": "piányi",
+   "en": "cheap",
+   "hsk": 2
+  },
+  "保存": {
+   "pinyin": "bǎocún",
+   "en": "to conserve; to preserve; to keep",
+   "hsk": 5
+  },
+  "信": {
+   "pinyin": "xìn",
+   "en": "letter; mail; to trust",
+   "hsk": 3
+  },
+  "借": {
+   "pinyin": "jiè",
+   "en": "to lend; to borrow; by means of",
+   "hsk": 3
+  },
+  "做": {
+   "pinyin": "zuò",
+   "en": "to make; to produce; to write",
+   "hsk": 1
+  },
+  "健康": {
+   "pinyin": "jiànkāng",
+   "en": "health; healthy",
+   "hsk": 3
+  },
+  "像": {
+   "pinyin": "xiàng",
+   "en": "to resemble; to be like; to look as if",
+   "hsk": 3
+  },
+  "儿子": {
+   "pinyin": "érzi",
+   "en": "son",
+   "hsk": 1
+  },
+  "元": {
+   "pinyin": "yuán",
+   "en": "currency unit (esp. Chinese yuan); first; original",
+   "hsk": 2
+  },
+  "先": {
+   "pinyin": "xiān",
+   "en": "early; prior; former",
+   "hsk": 3
+  },
+  "先生": {
+   "pinyin": "xiānsheng",
+   "en": "teacher; gentleman; sir",
+   "hsk": 1
+  },
+  "八": {
+   "pinyin": "bā",
+   "en": "eight; 8",
+   "hsk": 1
+  },
+  "公共汽车": {
+   "pinyin": "gōnggòngqìchē",
+   "en": "bus",
+   "hsk": 2
+  },
+  "公司": {
+   "pinyin": "gōngsī",
+   "en": "company",
+   "hsk": 2
+  },
+  "公园": {
+   "pinyin": "gōngyuán",
+   "en": "park (for public recreation)",
+   "hsk": 3
+  },
+  "公斤": {
+   "pinyin": "gōngjīn",
+   "en": "kilogram (kg)",
+   "hsk": 2
+  },
+  "六": {
+   "pinyin": "liù",
+   "en": "six; 6",
+   "hsk": 1
+  },
+  "关": {
+   "pinyin": "guān",
+   "en": "mountain pass; to close; to shut",
+   "hsk": 3
+  },
+  "关于": {
+   "pinyin": "guānyú",
+   "en": "pertaining to; concerning; with regard to",
+   "hsk": 3
+  },
+  "关心": {
+   "pinyin": "guānxīn",
+   "en": "to care about",
+   "hsk": 3
+  },
+  "关系": {
+   "pinyin": "guānxi",
+   "en": "relation; relationship; to concern",
+   "hsk": 3
+  },
+  "兴趣": {
+   "pinyin": "xìngqù",
+   "en": "interest (desire to know about sth); interest; hobby",
+   "hsk": 3
+  },
+  "其他": {
+   "pinyin": "qítā",
+   "en": "other; (sth or sb) else; the rest",
+   "hsk": 3
+  },
+  "其实": {
+   "pinyin": "qíshí",
+   "en": "actually; in fact; really",
+   "hsk": 3
+  },
+  "再": {
+   "pinyin": "zài",
+   "en": "again; once more; re-",
+   "hsk": 2
+  },
+  "再见": {
+   "pinyin": "zàijiàn",
+   "en": "goodbye",
+   "hsk": 1
+  },
+  "写": {
+   "pinyin": "xiě",
+   "en": "to write",
+   "hsk": 1
+  },
+  "冬": {
+   "pinyin": "dōng",
+   "en": "winter",
+   "hsk": 3
+  },
+  "冰箱": {
+   "pinyin": "bīngxiāng",
+   "en": "icebox; freezer cabinet; refrigerator",
+   "hsk": 3
+  },
+  "决定": {
+   "pinyin": "juédìng",
+   "en": "to decide (to do something); to resolve; decision",
+   "hsk": 3
+  },
+  "冷": {
+   "pinyin": "lěng",
+   "en": "cold",
+   "hsk": 1
+  },
+  "准备": {
+   "pinyin": "zhǔnbèi",
+   "en": "to prepare",
+   "hsk": 2
+  },
+  "几": {
+   "pinyin": "jī",
+   "en": "small table",
+   "hsk": 1
+  },
+  "几乎": {
+   "pinyin": "jīhū",
+   "en": "almost; nearly; practically",
+   "hsk": 3
+  },
+  "几点": {
+   "pinyin": "jǐdiǎn",
+   "en": "what time?; when?"
+  },
+  "出": {
+   "pinyin": "chū",
+   "en": "to go out; to come out; to occur",
+   "hsk": 2
+  },
+  "出差": {
+   "pinyin": "chūchāi",
+   "en": "to go on a business trip",
+   "topic": "Business",
+   "hsk": 4
+  },
+  "出现": {
+   "pinyin": "chūxiàn",
+   "en": "to appear; to arise; to emerge",
+   "hsk": 3
+  },
+  "出租车": {
+   "pinyin": "chūzūchē",
+   "en": "taxi; (Tw) rental car",
+   "hsk": 1
+  },
+  "分": {
+   "pinyin": "fēn",
+   "en": "to divide; to separate; to distribute",
+   "hsk": 3
+  },
+  "分析": {
+   "pinyin": "fēnxī",
+   "en": "analysis; to analyze",
+   "topic": "Data Analytics",
+   "hsk": 5
+  },
+  "分钟": {
+   "pinyin": "fēnzhōng",
+   "en": "minute",
+   "hsk": 1
+  },
+  "刚才": {
+   "pinyin": "gāngcái",
+   "en": "just now; a moment ago",
+   "hsk": 3
+  },
+  "利润": {
+   "pinyin": "lìrùn",
+   "en": "profit",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "别": {
+   "pinyin": "bié",
+   "en": "to leave; to part (from); (literary) to differentiate",
+   "hsk": 2
+  },
+  "别人": {
+   "pinyin": "biéren",
+   "en": "other people; others; other person",
+   "hsk": 3
+  },
+  "刮": {
+   "pinyin": "guā",
+   "en": "to scrape; to blow; to shave",
+   "hsk": 3
+  },
+  "到": {
+   "pinyin": "dào",
+   "en": "to reach; to arrive; to leave for",
+   "hsk": 2
+  },
+  "刷": {
+   "pinyin": "shuā",
+   "en": "to brush; to paint; to daub",
+   "hsk": 3
+  },
+  "刻": {
+   "pinyin": "kè",
+   "en": "quarter (hour); moment; to carve",
+   "hsk": 3
+  },
+  "前面": {
+   "pinyin": "qiánmiàn",
+   "en": "ahead; in front; preceding",
+   "hsk": 1
+  },
+  "办公室": {
+   "pinyin": "bàngōngshì",
+   "en": "office; business premises; bureau",
+   "hsk": 3
+  },
+  "办法": {
+   "pinyin": "bànfǎ",
+   "en": "means; method; way (of doing sth)",
+   "hsk": 3
+  },
+  "功能": {
+   "pinyin": "gōngnéng",
+   "en": "function; feature",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "动物": {
+   "pinyin": "dòngwù",
+   "en": "animal",
+   "hsk": 3
+  },
+  "努力": {
+   "pinyin": "nǔlì",
+   "en": "to make an effort; to try hard; to strive",
+   "hsk": 3
+  },
+  "包": {
+   "pinyin": "bāo",
+   "en": "to cover; to wrap; to hold",
+   "hsk": 3
+  },
+  "北京": {
+   "pinyin": "Běijīng",
+   "en": "Beijing",
+   "hsk": 1
+  },
+  "北方": {
+   "pinyin": "běifāng",
+   "en": "north; the northern part a country",
+   "hsk": 3
+  },
+  "医生": {
+   "pinyin": "yīshēng",
+   "en": "doctor",
+   "hsk": 1
+  },
+  "医院": {
+   "pinyin": "yīyuàn",
+   "en": "hospital",
+   "hsk": 1
+  },
+  "十": {
+   "pinyin": "shí",
+   "en": "ten; 10",
+   "hsk": 1
+  },
+  "千": {
+   "pinyin": "qiān",
+   "en": "thousand",
+   "hsk": 2
+  },
+  "升级": {
+   "pinyin": "shēngjí",
+   "en": "to go up by one grade; to be promoted"
+  },
+  "半": {
+   "pinyin": "bàn",
+   "en": "half; semi-; incomplete",
+   "hsk": 3
+  },
+  "卖": {
+   "pinyin": "mài",
+   "en": "to sell; to betray; to spare no effort",
+   "hsk": 2
+  },
+  "南": {
+   "pinyin": "nán",
+   "en": "south",
+   "hsk": 3
+  },
+  "历史": {
+   "pinyin": "lìshǐ",
+   "en": "history",
+   "hsk": 3
+  },
+  "厨房": {
+   "pinyin": "chúfáng",
+   "en": "kitchen",
+   "hsk": 3
+  },
+  "去": {
+   "pinyin": "qù",
+   "en": "to go",
+   "hsk": 1
+  },
+  "去年": {
+   "pinyin": "qùnián",
+   "en": "last year",
+   "hsk": 2
+  },
+  "参加": {
+   "pinyin": "cānjiā",
+   "en": "to participate; to take part; to join",
+   "hsk": 3
+  },
+  "又": {
+   "pinyin": "yòu",
+   "en": "(once) again; also; both... and...",
+   "hsk": 3
+  },
+  "双": {
+   "pinyin": "shuāng",
+   "en": "two; double; pair",
+   "hsk": 3
+  },
+  "双方": {
+   "pinyin": "shuāngfāng",
+   "en": "bilateral; both sides; both parties involved",
+   "hsk": 5
+  },
+  "发": {
+   "pinyin": "fā",
+   "en": "to send out; to show (one's feeling); to issue",
+   "hsk": 4
+  },
+  "发烧": {
+   "pinyin": "fāshāo",
+   "en": "to have a high temperature (from illness); to have a fever",
+   "hsk": 3
+  },
+  "发现": {
+   "pinyin": "fāxiàn",
+   "en": "to discover; to find",
+   "hsk": 3
+  },
+  "叔叔": {
+   "pinyin": "shūshu",
+   "en": "father's younger brother; uncle; Taiwan pr.",
+   "hsk": 3
+  },
+  "变化": {
+   "pinyin": "biànhuà",
+   "en": "(intransitive) to change; to vary; change",
+   "hsk": 3
+  },
+  "变量": {
+   "pinyin": "biànliàng",
+   "en": "variable",
+   "topic": "Data Analytics"
+  },
+  "口": {
+   "pinyin": "kǒu",
+   "en": "mouth; classifier for things with mouths",
+   "hsk": 3
+  },
+  "句子": {
+   "pinyin": "jùzi",
+   "en": "sentence",
+   "hsk": 3
+  },
+  "只": {
+   "pinyin": "zhǐ",
+   "en": "only; merely; just",
+   "hsk": 3
+  },
+  "叫": {
+   "pinyin": "jiào",
+   "en": "to be called; to call; to shout",
+   "hsk": 1
+  },
+  "可以": {
+   "pinyin": "kěyǐ",
+   "en": "can; may; possible",
+   "hsk": 2
+  },
+  "可爱": {
+   "pinyin": "kěài",
+   "en": "adorable; cute; lovely",
+   "hsk": 3
+  },
+  "可能": {
+   "pinyin": "kěnéng",
+   "en": "might (happen); possible; probable",
+   "hsk": 2
+  },
+  "可视化": {
+   "pinyin": "kěshìhuà",
+   "en": "visualization",
+   "topic": "Data Analytics"
+  },
+  "右边": {
+   "pinyin": "yòubian",
+   "en": "right side; right, to the right",
+   "hsk": 2
+  },
+  "号": {
+   "pinyin": "háo",
+   "en": "roar; cry",
+   "hsk": 2
+  },
+  "号码": {
+   "pinyin": "hàomǎ",
+   "en": "number",
+   "hsk": 4
+  },
+  "司机": {
+   "pinyin": "sījī",
+   "en": "chauffeur; driver",
+   "hsk": 3
+  },
+  "吃": {
+   "pinyin": "chī",
+   "en": "to eat",
+   "hsk": 1
+  },
+  "吃饭": {
+   "pinyin": "chīfàn",
+   "en": "to have a meal; to eat; to make a living"
+  },
+  "合作": {
+   "pinyin": "hézuò",
+   "en": "cooperation; to cooperate",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "合同": {
+   "pinyin": "hétong",
+   "en": "contract",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "合理": {
+   "pinyin": "hélǐ",
+   "en": "rational; reasonable; sensible",
+   "hsk": 5
+  },
+  "同事": {
+   "pinyin": "tóngshì",
+   "en": "colleague; co-worker",
+   "hsk": 3
+  },
+  "同学": {
+   "pinyin": "tóngxué",
+   "en": "to study at the same school; fellow student; classmate",
+   "hsk": 1
+  },
+  "同意": {
+   "pinyin": "tóngyì",
+   "en": "to agree",
+   "hsk": 3
+  },
+  "名": {
+   "pinyin": "míng",
+   "en": "name; noun (part of speech); place (e.g. among winners)"
+  },
+  "名字": {
+   "pinyin": "míngzi",
+   "en": "name (of a person or thing)",
+   "hsk": 1
+  },
+  "名片": {
+   "pinyin": "míngpiàn",
+   "en": "business card",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "后面": {
+   "pinyin": "hòumian",
+   "en": "the back; the rear; the last bit",
+   "hsk": 1
+  },
+  "向": {
+   "pinyin": "xiàng",
+   "en": "towards; to face; to turn towards",
+   "hsk": 2
+  },
+  "吗": {
+   "pinyin": "ma",
+   "en": "(question particle)",
+   "hsk": 1
+  },
+  "吧": {
+   "pinyin": "ba",
+   "en": "(particle: suggestion, \"let's\")",
+   "hsk": 2
+  },
+  "听": {
+   "pinyin": "yǐn",
+   "en": "smile (archaic)",
+   "hsk": 1
+  },
+  "告诉": {
+   "pinyin": "gàosu",
+   "en": "to tell",
+   "hsk": 2
+  },
+  "呢": {
+   "pinyin": "ne",
+   "en": "(particle: \"and you?\", \"what about...?\")",
+   "hsk": 1
+  },
+  "周末": {
+   "pinyin": "zhōumò",
+   "en": "weekend",
+   "hsk": 3
+  },
+  "和": {
+   "pinyin": "hé",
+   "en": "(joining two nouns) and; together with; with (Taiwan pr. )",
+   "hsk": 1
+  },
+  "咖啡": {
+   "pinyin": "kāfēi",
+   "en": "coffee (loanword)",
+   "hsk": 2
+  },
+  "品牌": {
+   "pinyin": "pǐnpái",
+   "en": "brand",
+   "topic": "Business"
+  },
+  "哥哥": {
+   "pinyin": "gēge",
+   "en": "older brother",
+   "hsk": 2
+  },
+  "哪": {
+   "pinyin": "nǎ",
+   "en": "how; which",
+   "hsk": 1
+  },
+  "哪儿": {
+   "pinyin": "nǎr",
+   "en": "where?"
+  },
+  "哭": {
+   "pinyin": "kū",
+   "en": "to cry; to weep",
+   "hsk": 3
+  },
+  "唱歌": {
+   "pinyin": "chànggē",
+   "en": "to sing a song",
+   "hsk": 2
+  },
+  "商业": {
+   "pinyin": "shāngyè",
+   "en": "business; commerce",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "商店": {
+   "pinyin": "shāngdiàn",
+   "en": "store; shop",
+   "hsk": 1
+  },
+  "啊": {
+   "pinyin": "ā",
+   "en": "interjection of surprise; Ah!; Oh!",
+   "hsk": 3
+  },
+  "啤酒": {
+   "pinyin": "píjiǔ",
+   "en": "beer (loanword)",
+   "hsk": 3
+  },
+  "喂": {
+   "pinyin": "wéi",
+   "en": "hello (when answering the phone)",
+   "hsk": 1
+  },
+  "喜欢": {
+   "pinyin": "xǐhuan",
+   "en": "to like",
+   "hsk": 1
+  },
+  "喝": {
+   "pinyin": "hē",
+   "en": "to drink",
+   "hsk": 1
+  },
+  "四": {
+   "pinyin": "sì",
+   "en": "four; 4",
+   "hsk": 1
+  },
+  "回": {
+   "pinyin": "huí",
+   "en": "to circle; to go back; to turn around",
+   "hsk": 1
+  },
+  "回答": {
+   "pinyin": "huídá",
+   "en": "to reply; to answer; reply",
+   "hsk": 2
+  },
+  "因为": {
+   "pinyin": "yīnwèi",
+   "en": "because",
+   "hsk": 2
+  },
+  "国人": {
+   "pinyin": "guórén",
+   "en": "compatriots (literary); fellow countrymen"
+  },
+  "国家": {
+   "pinyin": "guójiā",
+   "en": "country; nation; state",
+   "hsk": 3
+  },
+  "图书馆": {
+   "pinyin": "túshūguǎn",
+   "en": "library",
+   "hsk": 3
+  },
+  "图表": {
+   "pinyin": "túbiǎo",
+   "en": "chart; graph",
+   "topic": "Data Analytics"
+  },
+  "在": {
+   "pinyin": "zài",
+   "en": "to exist; to be alive; (of sb or sth) to be (located) at",
+   "hsk": 1
+  },
+  "地": {
+   "pinyin": "de",
+   "en": "-ly",
+   "hsk": 3
+  },
+  "地图": {
+   "pinyin": "dìtú",
+   "en": "map",
+   "hsk": 3
+  },
+  "地方": {
+   "pinyin": "dìfāng",
+   "en": "region; regional; local",
+   "hsk": 3
+  },
+  "地铁": {
+   "pinyin": "dìtiě",
+   "en": "underground railway; subway; subway train",
+   "hsk": 3
+  },
+  "地铁站": {
+   "pinyin": "dìtiězhàn",
+   "en": "subway station"
+  },
+  "坏": {
+   "pinyin": "huài",
+   "en": "bad; spoiled; broken",
+   "hsk": 3
+  },
+  "坐": {
+   "pinyin": "zuò",
+   "en": "to sit; to take a seat; to take (a bus, airplane etc)",
+   "hsk": 1
+  },
+  "块": {
+   "pinyin": "kuài",
+   "en": "yuan (money, colloquial); piece",
+   "hsk": 1
+  },
+  "城市": {
+   "pinyin": "chéngshì",
+   "en": "city; town",
+   "hsk": 3
+  },
+  "增长": {
+   "pinyin": "zēngzhǎng",
+   "en": "growth; to grow",
+   "topic": "Data Analytics",
+   "hsk": 4
+  },
+  "声音": {
+   "pinyin": "shēngyīn",
+   "en": "voice; sound",
+   "hsk": 3
+  },
+  "复习": {
+   "pinyin": "fùxí",
+   "en": "to review; revision",
+   "hsk": 3
+  },
+  "夏": {
+   "pinyin": "xià",
+   "en": "summer",
+   "hsk": 3
+  },
+  "外": {
+   "pinyin": "wài",
+   "en": "outside; in addition; foreign",
+   "hsk": 2
+  },
+  "多": {
+   "pinyin": "duō",
+   "en": "many; much; too many",
+   "hsk": 1
+  },
+  "多么": {
+   "pinyin": "duōme",
+   "en": "how (wonderful etc); what (a great idea etc)",
+   "hsk": 3
+  },
+  "多少": {
+   "pinyin": "duōshao",
+   "en": "how many; how much",
+   "hsk": 1
+  },
+  "大": {
+   "pinyin": "dà",
+   "en": "big; large; great",
+   "hsk": 1
+  },
+  "大学生": {
+   "pinyin": "dàxuéshēng",
+   "en": "university student; college student"
+  },
+  "大家": {
+   "pinyin": "dàjiā",
+   "en": "everyone; influential family; great expert",
+   "hsk": 2
+  },
+  "天气": {
+   "pinyin": "tiānqì",
+   "en": "weather",
+   "hsk": 1
+  },
+  "太": {
+   "pinyin": "tài",
+   "en": "highest; greatest; too (much)",
+   "hsk": 1
+  },
+  "太阳": {
+   "pinyin": "tàiyang",
+   "en": "sun",
+   "hsk": 3
+  },
+  "头发": {
+   "pinyin": "tóufa",
+   "en": "hair (on the head)",
+   "hsk": 3
+  },
+  "奇怪": {
+   "pinyin": "qíguài",
+   "en": "strange; odd; to marvel",
+   "hsk": 3
+  },
+  "女人": {
+   "pinyin": "nǚrén",
+   "en": "woman",
+   "hsk": 2
+  },
+  "女儿": {
+   "pinyin": "nǚér",
+   "en": "daughter",
+   "hsk": 1
+  },
+  "奶奶": {
+   "pinyin": "nǎinai",
+   "en": "(informal) grandma (paternal grandmother)",
+   "hsk": 3
+  },
+  "她": {
+   "pinyin": "tā",
+   "en": "she",
+   "hsk": 1
+  },
+  "好": {
+   "pinyin": "hǎo",
+   "en": "good; well",
+   "hsk": 1
+  },
+  "好吃": {
+   "pinyin": "hǎochī",
+   "en": "tasty; delicious",
+   "hsk": 2
+  },
+  "好用": {
+   "pinyin": "hǎoyòng",
+   "en": "easy to use"
+  },
+  "好的": {
+   "pinyin": "hǎo de",
+   "en": "OK; all right"
+  },
+  "如果": {
+   "pinyin": "rúguǒ",
+   "en": "if; in case; in the event that",
+   "hsk": 3
+  },
+  "妈妈": {
+   "pinyin": "māma",
+   "en": "mama; mommy; mother",
+   "hsk": 1
+  },
+  "妹妹": {
+   "pinyin": "mèimei",
+   "en": "younger sister; young woman",
+   "hsk": 2
+  },
+  "妻子": {
+   "pinyin": "qīzǐ",
+   "en": "wife and children",
+   "hsk": 2
+  },
+  "姐姐": {
+   "pinyin": "jiějie",
+   "en": "older sister",
+   "hsk": 2
+  },
+  "姓": {
+   "pinyin": "xìng",
+   "en": "family name; to be surnamed",
+   "hsk": 2
+  },
+  "字": {
+   "pinyin": "zì",
+   "en": "letter; symbol; character",
+   "hsk": 1
+  },
+  "字典": {
+   "pinyin": "zìdiǎn",
+   "en": "Chinese character dictionary; (coll.) dictionary",
+   "hsk": 3
+  },
+  "季节": {
+   "pinyin": "jìjié",
+   "en": "time; season; period",
+   "hsk": 3
+  },
+  "学": {
+   "pinyin": "xué",
+   "en": "to learn; to study; to imitate"
+  },
+  "学习": {
+   "pinyin": "xuéxí",
+   "en": "to study; to learn",
+   "hsk": 1
+  },
+  "学校": {
+   "pinyin": "xuéxiào",
+   "en": "school",
+   "hsk": 1
+  },
+  "学生": {
+   "pinyin": "xuésheng",
+   "en": "student",
+   "hsk": 1
+  },
+  "孩子": {
+   "pinyin": "háizi",
+   "en": "child",
+   "hsk": 2
+  },
+  "它": {
+   "pinyin": "tā",
+   "en": "it",
+   "hsk": 2
+  },
+  "安全": {
+   "pinyin": "ānquán",
+   "en": "safe; secure; safety",
+   "hsk": 4
+  },
+  "安娜": {
+   "pinyin": "Ānnà",
+   "en": "Anna (a name)"
+  },
+  "安静": {
+   "pinyin": "ānjìng",
+   "en": "quiet; peaceful; calm",
+   "hsk": 3
+  },
+  "完": {
+   "pinyin": "wán",
+   "en": "to finish; to be over; whole",
+   "hsk": 2
+  },
+  "完成": {
+   "pinyin": "wánchéng",
+   "en": "to complete; to finish",
+   "hsk": 3
+  },
+  "实用": {
+   "pinyin": "shíyòng",
+   "en": "practical; functional; pragmatic",
+   "hsk": 5
+  },
+  "客人": {
+   "pinyin": "kèrén",
+   "en": "visitor; guest; customer",
+   "hsk": 3
+  },
+  "客户": {
+   "pinyin": "kèhù",
+   "en": "client; customer",
+   "topic": "Business",
+   "hsk": 6
+  },
+  "害怕": {
+   "pinyin": "hàipà",
+   "en": "to be afraid; to be scared",
+   "hsk": 3
+  },
+  "家": {
+   "pinyin": "jiā",
+   "en": "home; family",
+   "hsk": 1
+  },
+  "容易": {
+   "pinyin": "róngyì",
+   "en": "easy; straightforward; likely",
+   "hsk": 3
+  },
+  "宾馆": {
+   "pinyin": "bīnguǎn",
+   "en": "guesthouse; lodge; hotel",
+   "hsk": 3
+  },
+  "对": {
+   "pinyin": "duì",
+   "en": "right; correct; towards",
+   "hsk": 4
+  },
+  "对不起": {
+   "pinyin": "duìbuqǐ",
+   "en": "I'm sorry; excuse me; I beg your pardon",
+   "hsk": 1
+  },
+  "小": {
+   "pinyin": "xiǎo",
+   "en": "small; tiny; few",
+   "hsk": 1
+  },
+  "小姐": {
+   "pinyin": "xiǎojie",
+   "en": "young lady; miss; (slang) prostitute",
+   "hsk": 1
+  },
+  "小心": {
+   "pinyin": "xiǎoxīn",
+   "en": "to be careful; to take care",
+   "hsk": 3
+  },
+  "小时": {
+   "pinyin": "xiǎoshí",
+   "en": "hour",
+   "hsk": 2
+  },
+  "少": {
+   "pinyin": "shǎo",
+   "en": "few; little",
+   "hsk": 1
+  },
+  "就": {
+   "pinyin": "jiù",
+   "en": "in that case; then; (after a clause of action) as soon as",
+   "hsk": 2
+  },
+  "层": {
+   "pinyin": "céng",
+   "en": "to pile on top of one another; layer; stratum",
+   "hsk": 3
+  },
+  "岁": {
+   "pinyin": "suì",
+   "en": "years old",
+   "hsk": 1
+  },
+  "工作": {
+   "pinyin": "gōngzuò",
+   "en": "work; to work",
+   "hsk": 1
+  },
+  "工具": {
+   "pinyin": "gōngjù",
+   "en": "tool; instrument; utensil",
+   "hsk": 4
+  },
+  "工程师": {
+   "pinyin": "gōngchéngshī",
+   "en": "engineer",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "左": {
+   "pinyin": "zuǒ",
+   "en": "left; the Left (politics); east"
+  },
+  "左边": {
+   "pinyin": "zuǒbian",
+   "en": "left; the left side; to the left of",
+   "hsk": 2
+  },
+  "差": {
+   "pinyin": "chā",
+   "en": "difference; discrepancy; (math.) difference",
+   "hsk": 3
+  },
+  "已经": {
+   "pinyin": "yǐjīng",
+   "en": "already",
+   "hsk": 2
+  },
+  "市场": {
+   "pinyin": "shìchǎng",
+   "en": "market",
+   "topic": "Business",
+   "hsk": 4
+  },
+  "希望": {
+   "pinyin": "xīwàng",
+   "en": "to hope; hope",
+   "hsk": 2
+  },
+  "带": {
+   "pinyin": "dài",
+   "en": "band; belt; girdle",
+   "hsk": 3
+  },
+  "帮": {
+   "pinyin": "bāng",
+   "en": "to help; to assist; to support"
+  },
+  "帮助": {
+   "pinyin": "bāngzhù",
+   "en": "to help; help",
+   "hsk": 2
+  },
+  "帮忙": {
+   "pinyin": "bāngmáng",
+   "en": "to help; to lend a hand; to do a favor",
+   "hsk": 3
+  },
+  "帽子": {
+   "pinyin": "màozi",
+   "en": "hat; cap; (fig.) label",
+   "hsk": 3
+  },
+  "干净": {
+   "pinyin": "gānjìng",
+   "en": "clean; neat",
+   "hsk": 3
+  },
+  "平均值": {
+   "pinyin": "píngjūnzhí",
+   "en": "average; mean",
+   "topic": "Data Analytics"
+  },
+  "年": {
+   "pinyin": "nián",
+   "en": "year",
+   "hsk": 1
+  },
+  "年级": {
+   "pinyin": "niánjí",
+   "en": "grade; year (in school, college etc)",
+   "hsk": 3
+  },
+  "年轻": {
+   "pinyin": "niánqīng",
+   "en": "young",
+   "hsk": 3
+  },
+  "应该": {
+   "pinyin": "yīnggāi",
+   "en": "should; ought to",
+   "hsk": 3
+  },
+  "开": {
+   "pinyin": "kāi",
+   "en": "to open; to start; to turn on",
+   "hsk": 1
+  },
+  "开始": {
+   "pinyin": "kāishǐ",
+   "en": "to begin; to start",
+   "hsk": 2
+  },
+  "弟弟": {
+   "pinyin": "dìdi",
+   "en": "younger brother",
+   "hsk": 2
+  },
+  "张": {
+   "pinyin": "zhāng",
+   "en": "to open up; to spread; sheet of paper",
+   "hsk": 2
+  },
+  "强": {
+   "pinyin": "jiàng",
+   "en": "stubborn; unyielding"
+  },
+  "当然": {
+   "pinyin": "dāngrán",
+   "en": "only natural; as it should be; certainly",
+   "hsk": 3
+  },
+  "影响": {
+   "pinyin": "yǐngxiǎng",
+   "en": "to affect; influence",
+   "hsk": 3
+  },
+  "往": {
+   "pinyin": "wǎng",
+   "en": "to go (in a direction); to; towards",
+   "hsk": 4
+  },
+  "往前": {
+   "pinyin": "wǎngqián",
+   "en": "to move forwards"
+  },
+  "很": {
+   "pinyin": "hěn",
+   "en": "(adverb of degree); quite; very",
+   "hsk": 1
+  },
+  "得": {
+   "pinyin": "de",
+   "en": "(particle linking a verb to how it's done)",
+   "hsk": 2
+  },
+  "必须": {
+   "pinyin": "bìxū",
+   "en": "to have to; must; compulsory",
+   "hsk": 3
+  },
+  "忘记": {
+   "pinyin": "wàngjì",
+   "en": "to forget",
+   "hsk": 3
+  },
+  "忙": {
+   "pinyin": "máng",
+   "en": "busy; hurriedly; to hurry",
+   "hsk": 2
+  },
+  "快": {
+   "pinyin": "kuài",
+   "en": "rapid; quick; speed",
+   "hsk": 2
+  },
+  "快乐": {
+   "pinyin": "kuàilè",
+   "en": "happy",
+   "hsk": 2
+  },
+  "怎么": {
+   "pinyin": "zěnme",
+   "en": "how?; what?; why?",
+   "hsk": 1
+  },
+  "怎么样": {
+   "pinyin": "zěnmeyàng",
+   "en": "how?; how about?; how was it?",
+   "hsk": 1
+  },
+  "总是": {
+   "pinyin": "zǒngshì",
+   "en": "always",
+   "hsk": 3
+  },
+  "您": {
+   "pinyin": "nín",
+   "en": "you",
+   "hsk": 2
+  },
+  "想": {
+   "pinyin": "xiǎng",
+   "en": "to think (about); to think of; to devise",
+   "hsk": 1
+  },
+  "愉快": {
+   "pinyin": "yúkuài",
+   "en": "cheerful; cheerily; delightful",
+   "hsk": 4
+  },
+  "意思": {
+   "pinyin": "yìsi",
+   "en": "meaning",
+   "hsk": 2
+  },
+  "感兴趣": {
+   "pinyin": "gǎnxìngqù",
+   "en": "to be interested"
+  },
+  "感冒": {
+   "pinyin": "gǎnmào",
+   "en": "to catch cold; (common) cold; (coll.) to be interested in",
+   "hsk": 3
+  },
+  "愿意": {
+   "pinyin": "yuànyì",
+   "en": "to wish; to want; ready",
+   "hsk": 3
+  },
+  "慢": {
+   "pinyin": "màn",
+   "en": "slow",
+   "hsk": 2
+  },
+  "懂": {
+   "pinyin": "dǒng",
+   "en": "to understand; to comprehend",
+   "hsk": 2
+  },
+  "成绩": {
+   "pinyin": "chéngjì",
+   "en": "achievement; performance records; grades",
+   "hsk": 3
+  },
+  "我": {
+   "pinyin": "wǒ",
+   "en": "I; me",
+   "hsk": 1
+  },
+  "我们": {
+   "pinyin": "wǒmen",
+   "en": "we; us; ourselves",
+   "hsk": 1
+  },
+  "或者": {
+   "pinyin": "huòzhě",
+   "en": "or; possibly; maybe",
+   "hsk": 3
+  },
+  "战略": {
+   "pinyin": "zhànlüè",
+   "en": "strategy",
+   "topic": "Business",
+   "hsk": 6
+  },
+  "房间": {
+   "pinyin": "fángjiān",
+   "en": "room",
+   "hsk": 2
+  },
+  "所以": {
+   "pinyin": "suǒyǐ",
+   "en": "so; therefore",
+   "hsk": 2
+  },
+  "手机": {
+   "pinyin": "shǒujī",
+   "en": "mobile phone",
+   "hsk": 2
+  },
+  "手表": {
+   "pinyin": "shǒubiǎo",
+   "en": "wristwatch",
+   "hsk": 2
+  },
+  "才": {
+   "pinyin": "cái",
+   "en": "ability; talent; sb of a certain type",
+   "hsk": 3
+  },
+  "打扫": {
+   "pinyin": "dǎsǎo",
+   "en": "to clean; to sweep",
+   "hsk": 3
+  },
+  "打电话": {
+   "pinyin": "dǎdiànhuà",
+   "en": "to make a telephone call",
+   "hsk": 1
+  },
+  "打算": {
+   "pinyin": "dǎsuàn",
+   "en": "to plan; to intend",
+   "hsk": 3
+  },
+  "打篮球": {
+   "pinyin": "dǎlánqiú",
+   "en": "to play basketball",
+   "hsk": 2
+  },
+  "找": {
+   "pinyin": "zhǎo",
+   "en": "to try to find; to look for; to call on sb",
+   "hsk": 2
+  },
+  "把": {
+   "pinyin": "bǎ",
+   "en": "to hold; to grasp",
+   "hsk": 3
+  },
+  "投资": {
+   "pinyin": "tóuzī",
+   "en": "investment; to invest",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "护照": {
+   "pinyin": "hùzhào",
+   "en": "passport",
+   "hsk": 3
+  },
+  "报告": {
+   "pinyin": "bàogào",
+   "en": "report",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "报纸": {
+   "pinyin": "bàozhǐ",
+   "en": "newspaper; newsprint",
+   "hsk": 2
+  },
+  "担心": {
+   "pinyin": "dānxīn",
+   "en": "anxious; worried; uneasy",
+   "hsk": 3
+  },
+  "拐": {
+   "pinyin": "guǎi",
+   "en": "to turn (a corner etc); to kidnap; to swindle"
+  },
+  "拿": {
+   "pinyin": "ná",
+   "en": "to hold; to seize; to catch",
+   "hsk": 3
+  },
+  "指标": {
+   "pinyin": "zhǐbiāo",
+   "en": "metric; indicator",
+   "topic": "Data Analytics",
+   "hsk": 6
+  },
+  "换": {
+   "pinyin": "huàn",
+   "en": "to exchange; to change (clothes etc); to substitute",
+   "hsk": 3
+  },
+  "接": {
+   "pinyin": "jiē",
+   "en": "to receive; to answer (the phone); to meet or welcome sb",
+   "hsk": 3
+  },
+  "接口": {
+   "pinyin": "jiēkǒu",
+   "en": "interface; API",
+   "topic": "Engineering"
+  },
+  "控制": {
+   "pinyin": "kòngzhì",
+   "en": "to control",
+   "hsk": 5
+  },
+  "提高": {
+   "pinyin": "tígāo",
+   "en": "to improve; to raise",
+   "hsk": 3
+  },
+  "搬": {
+   "pinyin": "bān",
+   "en": "to move (i.e. relocate oneself); to move; to shift",
+   "hsk": 3
+  },
+  "收入": {
+   "pinyin": "shōurù",
+   "en": "income; revenue",
+   "topic": "Business",
+   "hsk": 4
+  },
+  "放": {
+   "pinyin": "fàng",
+   "en": "to put; to place; to release",
+   "hsk": 3
+  },
+  "放心": {
+   "pinyin": "fàngxīn",
+   "en": "to feel relieved; to feel reassured; to be at ease",
+   "hsk": 3
+  },
+  "故事": {
+   "pinyin": "gùshì",
+   "en": "old practice",
+   "hsk": 3
+  },
+  "效率": {
+   "pinyin": "xiàolǜ",
+   "en": "efficiency",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "教": {
+   "pinyin": "jiāo",
+   "en": "to teach",
+   "hsk": 3
+  },
+  "教室": {
+   "pinyin": "jiàoshì",
+   "en": "classroom",
+   "hsk": 2
+  },
+  "敢": {
+   "pinyin": "gǎn",
+   "en": "to dare; daring; (polite) may I venture",
+   "hsk": 3
+  },
+  "数学": {
+   "pinyin": "shùxué",
+   "en": "mathematics; mathematical",
+   "hsk": 3
+  },
+  "数据": {
+   "pinyin": "shùjù",
+   "en": "data",
+   "topic": "Data Analytics",
+   "hsk": 5
+  },
+  "数据库": {
+   "pinyin": "shùjùkù",
+   "en": "database",
+   "topic": "Engineering"
+  },
+  "数据集": {
+   "pinyin": "shùjùjí",
+   "en": "dataset",
+   "topic": "Data Analytics"
+  },
+  "数量": {
+   "pinyin": "shùliàng",
+   "en": "amount; quantity; quantitative",
+   "hsk": 4
+  },
+  "文化": {
+   "pinyin": "wénhuà",
+   "en": "culture",
+   "hsk": 3
+  },
+  "文档": {
+   "pinyin": "wéndàng",
+   "en": "(computer) file; document; documentation"
+  },
+  "新": {
+   "pinyin": "xīn",
+   "en": "new; newly; meso- (chemistry)",
+   "hsk": 2
+  },
+  "新闻": {
+   "pinyin": "xīnwén",
+   "en": "news",
+   "hsk": 3
+  },
+  "新鲜": {
+   "pinyin": "xīnxiān",
+   "en": "fresh (experience, food etc); freshness; novel",
+   "hsk": 3
+  },
+  "方便": {
+   "pinyin": "fāngbiàn",
+   "en": "convenient; suitable; to facilitate",
+   "hsk": 3
+  },
+  "旁边": {
+   "pinyin": "pángbiān",
+   "en": "side; adjacent place",
+   "hsk": 2
+  },
+  "旅游": {
+   "pinyin": "lǚyóu",
+   "en": "to travel; tourism",
+   "hsk": 2
+  },
+  "日": {
+   "pinyin": "rì",
+   "en": "sun; day; date, day of the month",
+   "hsk": 1
+  },
+  "旧": {
+   "pinyin": "jiù",
+   "en": "old; opposite: new 新; former",
+   "hsk": 3
+  },
+  "早上": {
+   "pinyin": "zǎoshang",
+   "en": "early morning",
+   "hsk": 2
+  },
+  "早上好": {
+   "pinyin": "zǎoshanghǎo",
+   "en": "Good morning!"
+  },
+  "早点": {
+   "pinyin": "zǎodiǎn",
+   "en": "breakfast"
+  },
+  "时候": {
+   "pinyin": "shíhou",
+   "en": "time; length of time; moment",
+   "hsk": 1
+  },
+  "时间": {
+   "pinyin": "shíjiān",
+   "en": "time",
+   "hsk": 2
+  },
+  "明天": {
+   "pinyin": "míngtiān",
+   "en": "tomorrow",
+   "hsk": 1
+  },
+  "明年": {
+   "pinyin": "míngnián",
+   "en": "next year"
+  },
+  "明白": {
+   "pinyin": "míngbai",
+   "en": "clear; obvious; unequivocal",
+   "hsk": 3
+  },
+  "星期": {
+   "pinyin": "xīngqī",
+   "en": "week; day of the week; Sunday",
+   "hsk": 1
+  },
+  "星期一": {
+   "pinyin": "Xīngqīyī",
+   "en": "Monday"
+  },
+  "春": {
+   "pinyin": "chūn",
+   "en": "spring (season); gay; joyful",
+   "hsk": 3
+  },
+  "昨天": {
+   "pinyin": "zuótiān",
+   "en": "yesterday",
+   "hsk": 1
+  },
+  "是": {
+   "pinyin": "shì",
+   "en": "to be",
+   "hsk": 1
+  },
+  "显示": {
+   "pinyin": "xiǎnshì",
+   "en": "to show; to illustrate; to display",
+   "hsk": 5
+  },
+  "晚上": {
+   "pinyin": "wǎnshang",
+   "en": "evening; night; in the evening",
+   "hsk": 2
+  },
+  "普通话": {
+   "pinyin": "pǔtōnghuà",
+   "en": "Mandarin (common language); Putonghua; ordinary speech",
+   "hsk": 3
+  },
+  "晴": {
+   "pinyin": "qíng",
+   "en": "clear; fine (weather)",
+   "hsk": 2
+  },
+  "更": {
+   "pinyin": "gēng",
+   "en": "to change or replace; to experience",
+   "hsk": 3
+  },
+  "更新": {
+   "pinyin": "gēngxīn",
+   "en": "to replace the old with new; to renew; to renovate",
+   "hsk": 6
+  },
+  "最": {
+   "pinyin": "zuì",
+   "en": "most; the most; -est (superlative suffix)",
+   "hsk": 2
+  },
+  "最新": {
+   "pinyin": "zuìxīn",
+   "en": "latest; newest"
+  },
+  "最近": {
+   "pinyin": "zuìjìn",
+   "en": "recently; soon; nearest",
+   "hsk": 3
+  },
+  "月": {
+   "pinyin": "yuè",
+   "en": "moon; month; monthly",
+   "hsk": 1
+  },
+  "月亮": {
+   "pinyin": "yuèliang",
+   "en": "the moon",
+   "hsk": 3
+  },
+  "有": {
+   "pinyin": "yǒu",
+   "en": "to have; there is; (bound form) having",
+   "hsk": 1
+  },
+  "有名": {
+   "pinyin": "yǒumíng",
+   "en": "famous; well-known",
+   "hsk": 3
+  },
+  "有意思": {
+   "pinyin": "yǒuyìsi",
+   "en": "interesting; meaningful; enjoyable"
+  },
+  "有点儿": {
+   "pinyin": "yǒudiǎnr",
+   "en": "a little; somewhat"
+  },
+  "朋友": {
+   "pinyin": "péngyou",
+   "en": "friend",
+   "hsk": 1
+  },
+  "服务": {
+   "pinyin": "fúwù",
+   "en": "to serve; service"
+  },
+  "服务员": {
+   "pinyin": "fúwùyuán",
+   "en": "waiter; waitress; attendant",
+   "hsk": 2
+  },
+  "服务器": {
+   "pinyin": "fúwùqì",
+   "en": "server",
+   "topic": "Engineering"
+  },
+  "本": {
+   "pinyin": "běn",
+   "en": "root; stem; origin",
+   "hsk": 1
+  },
+  "机会": {
+   "pinyin": "jīhuì",
+   "en": "opportunity; chance",
+   "hsk": 3
+  },
+  "机场": {
+   "pinyin": "jīchǎng",
+   "en": "airport",
+   "hsk": 2
+  },
+  "李明": {
+   "pinyin": "Lǐ Míng",
+   "en": "Li Ming (a name)"
+  },
+  "条": {
+   "pinyin": "tiáo",
+   "en": "strip; item; article",
+   "hsk": 3
+  },
+  "来": {
+   "pinyin": "lái",
+   "en": "to come; hither; ever since (as in 自古以来)",
+   "hsk": 1
+  },
+  "杯": {
+   "pinyin": "bēi",
+   "en": "cup; trophy cup; glass, cup"
+  },
+  "杯子": {
+   "pinyin": "bēizi",
+   "en": "cup; glass",
+   "hsk": 1
+  },
+  "极": {
+   "pinyin": "jí",
+   "en": "extremely; pole (geography, physics); utmost",
+   "hsk": 3
+  },
+  "果汁": {
+   "pinyin": "guǒzhī",
+   "en": "fruit juice",
+   "hsk": 3
+  },
+  "架构": {
+   "pinyin": "jiàgòu",
+   "en": "architecture",
+   "topic": "Engineering"
+  },
+  "查询": {
+   "pinyin": "cháxún",
+   "en": "query; to look up",
+   "topic": "Data Analytics"
+  },
+  "树": {
+   "pinyin": "shù",
+   "en": "tree; to cultivate; to set up",
+   "hsk": 3
+  },
+  "校长": {
+   "pinyin": "xiàozhǎng",
+   "en": "(college, university) president; headmaster",
+   "hsk": 3
+  },
+  "样本": {
+   "pinyin": "yàngběn",
+   "en": "sample",
+   "topic": "Data Analytics"
+  },
+  "根据": {
+   "pinyin": "gēnjù",
+   "en": "according to; based on; basis",
+   "hsk": 3
+  },
+  "桌子": {
+   "pinyin": "zhuōzi",
+   "en": "table; desk",
+   "hsk": 1
+  },
+  "检查": {
+   "pinyin": "jiǎnchá",
+   "en": "to check; to inspect",
+   "hsk": 3
+  },
+  "椅子": {
+   "pinyin": "yǐzi",
+   "en": "chair",
+   "hsk": 1
+  },
+  "楼": {
+   "pinyin": "lóu",
+   "en": "house with more than 1 story; storied building; floor",
+   "hsk": 3
+  },
+  "模型": {
+   "pinyin": "móxíng",
+   "en": "model",
+   "topic": "Data Analytics",
+   "hsk": 6
+  },
+  "次": {
+   "pinyin": "cì",
+   "en": "next in sequence; second; the second (day, time etc)",
+   "hsk": 2
+  },
+  "欢迎": {
+   "pinyin": "huānyíng",
+   "en": "to welcome; welcome",
+   "hsk": 2
+  },
+  "正在": {
+   "pinyin": "zhèngzài",
+   "en": "just at (that time); right in (that place)",
+   "hsk": 2
+  },
+  "段": {
+   "pinyin": "duàn",
+   "en": "paragraph; section; segment",
+   "hsk": 3
+  },
+  "每": {
+   "pinyin": "měi",
+   "en": "each; every",
+   "hsk": 2
+  },
+  "每天": {
+   "pinyin": "měitiān",
+   "en": "every day; everyday"
+  },
+  "比": {
+   "pinyin": "bī",
+   "en": "euphemistic variant of 屄",
+   "hsk": 2
+  },
+  "比赛": {
+   "pinyin": "bǐsài",
+   "en": "competition (sports etc); match; to compete",
+   "hsk": 3
+  },
+  "比较": {
+   "pinyin": "bǐjiào",
+   "en": "to compare; to contrast; comparatively",
+   "hsk": 3
+  },
+  "水": {
+   "pinyin": "shuǐ",
+   "en": "water",
+   "hsk": 1
+  },
+  "水平": {
+   "pinyin": "shuǐpíng",
+   "en": "level (of achievement etc); standard; horizontal",
+   "hsk": 3
+  },
+  "水果": {
+   "pinyin": "shuǐguǒ",
+   "en": "fruit",
+   "hsk": 1
+  },
+  "汉语": {
+   "pinyin": "Hànyǔ",
+   "en": "Chinese (language)",
+   "hsk": 1
+  },
+  "没": {
+   "pinyin": "méi",
+   "en": "have not; not",
+   "hsk": 1
+  },
+  "没关系": {
+   "pinyin": "méiguānxi",
+   "en": "it doesn't matter",
+   "hsk": 1
+  },
+  "没有": {
+   "pinyin": "méiyǒu",
+   "en": "haven't; hasn't; doesn't exist"
+  },
+  "河": {
+   "pinyin": "hé",
+   "en": "river",
+   "hsk": 3
+  },
+  "注意": {
+   "pinyin": "zhùyì",
+   "en": "to take note of; to pay attention to",
+   "hsk": 3
+  },
+  "洗": {
+   "pinyin": "xǐ",
+   "en": "to wash; to bathe; to develop (photographs)",
+   "hsk": 2
+  },
+  "洗手间": {
+   "pinyin": "xǐshǒujiān",
+   "en": "toilet; lavatory; washroom",
+   "hsk": 3
+  },
+  "洗澡": {
+   "pinyin": "xǐzǎo",
+   "en": "to bathe; to take a shower",
+   "hsk": 3
+  },
+  "测试": {
+   "pinyin": "cèshì",
+   "en": "test; to test",
+   "topic": "Engineering"
+  },
+  "清楚": {
+   "pinyin": "qīngchu",
+   "en": "clear; distinct; to understand thoroughly",
+   "hsk": 3
+  },
+  "清洗": {
+   "pinyin": "qīngxǐ",
+   "en": "to clean (data)",
+   "topic": "Data Analytics"
+  },
+  "渴": {
+   "pinyin": "kě",
+   "en": "thirsty",
+   "hsk": 3
+  },
+  "游戏": {
+   "pinyin": "yóuxì",
+   "en": "game; to play",
+   "hsk": 3
+  },
+  "游泳": {
+   "pinyin": "yóuyǒng",
+   "en": "swimming; to swim",
+   "hsk": 2
+  },
+  "满意": {
+   "pinyin": "mǎnyì",
+   "en": "satisfied",
+   "hsk": 3
+  },
+  "漂亮": {
+   "pinyin": "piàoliang",
+   "en": "pretty; beautiful",
+   "hsk": 1
+  },
+  "漏洞": {
+   "pinyin": "lòudòng",
+   "en": "bug; vulnerability",
+   "topic": "Engineering"
+  },
+  "激烈": {
+   "pinyin": "jīliè",
+   "en": "intense; fierce; (of pain) acute",
+   "hsk": 5
+  },
+  "火车站": {
+   "pinyin": "huǒchēzhàn",
+   "en": "train station",
+   "hsk": 1
+  },
+  "灯": {
+   "pinyin": "dēng",
+   "en": "lamp; light; lantern",
+   "hsk": 3
+  },
+  "点": {
+   "pinyin": "diǎn",
+   "en": "point; dot; drop",
+   "hsk": 1
+  },
+  "热": {
+   "pinyin": "rè",
+   "en": "to warm up; to heat up; hot (of weather)",
+   "hsk": 1
+  },
+  "热情": {
+   "pinyin": "rèqíng",
+   "en": "cordial; enthusiastic; passion",
+   "hsk": 3
+  },
+  "然后": {
+   "pinyin": "ránhòu",
+   "en": "then; after that; afterwards",
+   "hsk": 3
+  },
+  "照片": {
+   "pinyin": "zhàopiàn",
+   "en": "photograph; picture",
+   "hsk": 3
+  },
+  "照相机": {
+   "pinyin": "zhàoxiàngjī",
+   "en": "camera",
+   "hsk": 3
+  },
+  "照顾": {
+   "pinyin": "zhàogu",
+   "en": "to take care of; to show consideration; to attend to",
+   "hsk": 3
+  },
+  "熊猫": {
+   "pinyin": "xióngmāo",
+   "en": "panda",
+   "hsk": 3
+  },
+  "爬山": {
+   "pinyin": "páshān",
+   "en": "to climb a mountain; to mountaineer; hiking",
+   "hsk": 3
+  },
+  "爱": {
+   "pinyin": "ài",
+   "en": "to love; to be fond of; to like",
+   "hsk": 1
+  },
+  "爱好": {
+   "pinyin": "àihào",
+   "en": "to like; to be fond of; to take pleasure in",
+   "hsk": 3
+  },
+  "爷爷": {
+   "pinyin": "yéye",
+   "en": "(coll.) father's father; paternal grandfather",
+   "hsk": 3
+  },
+  "爸爸": {
+   "pinyin": "bàba",
+   "en": "(coll.) father; dad",
+   "hsk": 1
+  },
+  "版本": {
+   "pinyin": "bǎnběn",
+   "en": "version",
+   "topic": "Engineering",
+   "hsk": 6
+  },
+  "牛奶": {
+   "pinyin": "niúnǎi",
+   "en": "cow's milk",
+   "hsk": 2
+  },
+  "牛肉面": {
+   "pinyin": "niúròumiàn",
+   "en": "beef noodle soup"
+  },
+  "特别": {
+   "pinyin": "tèbié",
+   "en": "unusual; special; very",
+   "hsk": 3
+  },
+  "狗": {
+   "pinyin": "gǒu",
+   "en": "dog",
+   "hsk": 1
+  },
+  "猫": {
+   "pinyin": "māo",
+   "en": "cat; (dialect) to hide oneself; (coll.) modem",
+   "hsk": 1
+  },
+  "王小明": {
+   "pinyin": "Wáng Xiǎomíng",
+   "en": "Wang Xiaoming (a name)"
+  },
+  "玩": {
+   "pinyin": "wán",
+   "en": "to play; to have fun; to trifle with",
+   "hsk": 2
+  },
+  "环境": {
+   "pinyin": "huánjìng",
+   "en": "environment",
+   "hsk": 3
+  },
+  "现在": {
+   "pinyin": "xiànzài",
+   "en": "now; at present; at the moment",
+   "hsk": 1
+  },
+  "班": {
+   "pinyin": "bān",
+   "en": "team; class; grade",
+   "hsk": 3
+  },
+  "甜": {
+   "pinyin": "tián",
+   "en": "sweet",
+   "hsk": 3
+  },
+  "生日": {
+   "pinyin": "shēngrì",
+   "en": "birthday",
+   "hsk": 2
+  },
+  "生日快乐": {
+   "pinyin": "shēngrìkuàilè",
+   "en": "Happy birthday"
+  },
+  "生气": {
+   "pinyin": "shēngqì",
+   "en": "to get angry; to take offense; angry",
+   "hsk": 3
+  },
+  "生病": {
+   "pinyin": "shēngbìng",
+   "en": "to fall ill",
+   "hsk": 2
+  },
+  "用": {
+   "pinyin": "yòng",
+   "en": "to use; to employ; to have to",
+   "hsk": 3
+  },
+  "用户": {
+   "pinyin": "yònghù",
+   "en": "user; consumer; subscriber",
+   "hsk": 6
+  },
+  "电": {
+   "pinyin": "diàn",
+   "en": "lightning; electricity; electric (bound form)"
+  },
+  "电子": {
+   "pinyin": "diànzǐ",
+   "en": "electronic; electron (particle physics)",
+   "hsk": 3
+  },
+  "电子邮件": {
+   "pinyin": "diànzǐ yóujiàn",
+   "en": "email",
+   "hsk": 3
+  },
+  "电影": {
+   "pinyin": "diànyǐng",
+   "en": "movie; film",
+   "hsk": 1
+  },
+  "电梯": {
+   "pinyin": "diàntī",
+   "en": "elevator; escalator",
+   "hsk": 3
+  },
+  "电脑": {
+   "pinyin": "diànnǎo",
+   "en": "computer",
+   "hsk": 1
+  },
+  "电视": {
+   "pinyin": "diànshì",
+   "en": "television; TV",
+   "hsk": 1
+  },
+  "电话": {
+   "pinyin": "diànhuà",
+   "en": "telephone; phone call; phone number"
+  },
+  "男人": {
+   "pinyin": "nánrén",
+   "en": "a man; a male; men",
+   "hsk": 2
+  },
+  "画": {
+   "pinyin": "huà",
+   "en": "to draw; to paint; picture",
+   "hsk": 3
+  },
+  "疼": {
+   "pinyin": "téng",
+   "en": "(it) hurts; sore; to love dearly",
+   "hsk": 3
+  },
+  "瘦": {
+   "pinyin": "shòu",
+   "en": "thin; to lose weight; (of clothing) tight",
+   "hsk": 3
+  },
+  "登录": {
+   "pinyin": "dēnglù",
+   "en": "to register; to log in",
+   "hsk": 6
+  },
+  "白": {
+   "pinyin": "bái",
+   "en": "white; snowy; pure",
+   "hsk": 2
+  },
+  "百": {
+   "pinyin": "bǎi",
+   "en": "hundred; numerous; all kinds of",
+   "hsk": 2
+  },
+  "百分之": {
+   "pinyin": "bǎifēnzhī",
+   "en": "percent"
+  },
+  "百分比": {
+   "pinyin": "bǎifēnbǐ",
+   "en": "percentage",
+   "topic": "Data Analytics"
+  },
+  "的": {
+   "pinyin": "de",
+   "en": "(possessive / descriptive particle)",
+   "hsk": 1
+  },
+  "盘子": {
+   "pinyin": "pánzi",
+   "en": "tray; plate; dish",
+   "hsk": 3
+  },
+  "相信": {
+   "pinyin": "xiāngxìn",
+   "en": "to be convinced (that sth is true); to believe",
+   "hsk": 3
+  },
+  "相关性": {
+   "pinyin": "xiāngguānxìng",
+   "en": "correlation",
+   "topic": "Data Analytics"
+  },
+  "相同": {
+   "pinyin": "xiāngtóng",
+   "en": "identical; same",
+   "hsk": 3
+  },
+  "看": {
+   "pinyin": "kàn",
+   "en": "to look; to watch; to read",
+   "hsk": 1
+  },
+  "看法": {
+   "pinyin": "kànfǎ",
+   "en": "way of looking at a thing; view; opinion",
+   "hsk": 4
+  },
+  "看见": {
+   "pinyin": "kànjiàn",
+   "en": "to see; to catch sight of",
+   "hsk": 1
+  },
+  "真": {
+   "pinyin": "zhēn",
+   "en": "really; truly; indeed",
+   "hsk": 2
+  },
+  "眼睛": {
+   "pinyin": "yǎnjing",
+   "en": "eye",
+   "hsk": 2
+  },
+  "眼镜": {
+   "pinyin": "yǎnjìng",
+   "en": "spectacles; eyeglasses",
+   "hsk": 3
+  },
+  "着": {
+   "pinyin": "zhe",
+   "en": "(particle: ongoing state)",
+   "hsk": 2
+  },
+  "着急": {
+   "pinyin": "zháojí",
+   "en": "to worry; to feel anxious; to feel a sense of urgency",
+   "hsk": 3
+  },
+  "睡觉": {
+   "pinyin": "shuìjiào",
+   "en": "to go to bed; to sleep",
+   "hsk": 1
+  },
+  "知道": {
+   "pinyin": "zhīdào",
+   "en": "to know",
+   "hsk": 2
+  },
+  "短": {
+   "pinyin": "duǎn",
+   "en": "short; brief; to lack",
+   "hsk": 3
+  },
+  "矮": {
+   "pinyin": "ǎi",
+   "en": "low; short (in length)",
+   "hsk": 3
+  },
+  "硬件": {
+   "pinyin": "yìngjiàn",
+   "en": "hardware",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "碗": {
+   "pinyin": "wǎn",
+   "en": "bowl; cup",
+   "hsk": 3
+  },
+  "礼物": {
+   "pinyin": "lǐwù",
+   "en": "gift; present",
+   "hsk": 3
+  },
+  "祝": {
+   "pinyin": "zhù",
+   "en": "to pray for; to wish",
+   "hsk": 3
+  },
+  "票": {
+   "pinyin": "piào",
+   "en": "ticket; ballot; banknote",
+   "hsk": 2
+  },
+  "离": {
+   "pinyin": "chī",
+   "en": "mythical beast (archaic)",
+   "hsk": 2
+  },
+  "离开": {
+   "pinyin": "líkāi",
+   "en": "to depart; to leave",
+   "hsk": 3
+  },
+  "秋": {
+   "pinyin": "qiū",
+   "en": "autumn; fall; harvest time",
+   "hsk": 3
+  },
+  "种": {
+   "pinyin": "zhǒng",
+   "en": "seed; species; kind",
+   "hsk": 3
+  },
+  "程序": {
+   "pinyin": "chéngxù",
+   "en": "program",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "稳定": {
+   "pinyin": "wěndìng",
+   "en": "steady; stable; stability",
+   "hsk": 5
+  },
+  "空调": {
+   "pinyin": "kōngtiáo",
+   "en": "air conditioning; air conditioner",
+   "hsk": 3
+  },
+  "穿": {
+   "pinyin": "chuān",
+   "en": "to wear; to put on; to dress",
+   "hsk": 2
+  },
+  "突然": {
+   "pinyin": "tūrán",
+   "en": "sudden; abrupt; unexpected",
+   "hsk": 3
+  },
+  "站": {
+   "pinyin": "zhàn",
+   "en": "station; to stand; to halt",
+   "hsk": 3
+  },
+  "竞争": {
+   "pinyin": "jìngzhēng",
+   "en": "competition; to compete",
+   "topic": "Business",
+   "hsk": 4
+  },
+  "笑": {
+   "pinyin": "xiào",
+   "en": "to laugh; to smile; to laugh at",
+   "hsk": 2
+  },
+  "第一": {
+   "pinyin": "dìyī",
+   "en": "first; number one; primary",
+   "hsk": 2
+  },
+  "筷子": {
+   "pinyin": "kuàizi",
+   "en": "chopsticks",
+   "hsk": 3
+  },
+  "签": {
+   "pinyin": "qiān",
+   "en": "to sign one's name; to write brief comments on a document"
+  },
+  "简单": {
+   "pinyin": "jiǎndān",
+   "en": "simple",
+   "hsk": 3
+  },
+  "米": {
+   "pinyin": "mǐ",
+   "en": "rice; meter (classifier)",
+   "hsk": 3
+  },
+  "米饭": {
+   "pinyin": "mǐfàn",
+   "en": "(cooked) rice",
+   "hsk": 1
+  },
+  "糖": {
+   "pinyin": "táng",
+   "en": "sugar; sweets; candy",
+   "hsk": 3
+  },
+  "系统": {
+   "pinyin": "xìtǒng",
+   "en": "system",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "累": {
+   "pinyin": "lěi",
+   "en": "to accumulate; to involve or implicate (Taiwan pr. )",
+   "hsk": 2
+  },
+  "红": {
+   "pinyin": "hóng",
+   "en": "red; popular; revolutionary",
+   "hsk": 2
+  },
+  "练习": {
+   "pinyin": "liànxí",
+   "en": "to practice; exercise; drill",
+   "hsk": 3
+  },
+  "终于": {
+   "pinyin": "zhōngyú",
+   "en": "at last; in the end; finally",
+   "hsk": 3
+  },
+  "经常": {
+   "pinyin": "jīngcháng",
+   "en": "often; frequently",
+   "hsk": 3
+  },
+  "经理": {
+   "pinyin": "jīnglǐ",
+   "en": "manager",
+   "topic": "Business",
+   "hsk": 3
+  },
+  "经过": {
+   "pinyin": "jīngguò",
+   "en": "to pass; to go through; process",
+   "hsk": 3
+  },
+  "结婚": {
+   "pinyin": "jiéhūn",
+   "en": "to marry; to get married",
+   "hsk": 3
+  },
+  "结束": {
+   "pinyin": "jiéshù",
+   "en": "termination; to finish; to end",
+   "hsk": 3
+  },
+  "结果": {
+   "pinyin": "jiéguǒ",
+   "en": "result; outcome",
+   "topic": "Data Analytics",
+   "hsk": 4
+  },
+  "给": {
+   "pinyin": "gěi",
+   "en": "to; for; for the benefit of",
+   "hsk": 2
+  },
+  "统计": {
+   "pinyin": "tǒngjì",
+   "en": "statistics",
+   "topic": "Data Analytics",
+   "hsk": 6
+  },
+  "统计学": {
+   "pinyin": "tǒngjìxué",
+   "en": "statistics"
+  },
+  "绿": {
+   "pinyin": "lǜ",
+   "en": "green; (slang) (derived from 绿帽子) to cheat on",
+   "hsk": 3
+  },
+  "网络": {
+   "pinyin": "wǎngluò",
+   "en": "network; internet",
+   "topic": "Engineering",
+   "hsk": 6
+  },
+  "羊肉": {
+   "pinyin": "yángròu",
+   "en": "mutton; goat meat",
+   "hsk": 2
+  },
+  "美国": {
+   "pinyin": "Měiguó",
+   "en": "United States; USA; US"
+  },
+  "老": {
+   "pinyin": "lǎo",
+   "en": "prefix used before the surname of a person or a numeral indicating…",
+   "hsk": 3
+  },
+  "老师": {
+   "pinyin": "lǎoshī",
+   "en": "teacher",
+   "hsk": 1
+  },
+  "考试": {
+   "pinyin": "kǎoshì",
+   "en": "exam; test",
+   "hsk": 2
+  },
+  "而且": {
+   "pinyin": "érqiě",
+   "en": "(not only ...) but also; moreover; in addition",
+   "hsk": 3
+  },
+  "耳朵": {
+   "pinyin": "ěrduo",
+   "en": "ear; handle (on a cup)",
+   "hsk": 3
+  },
+  "聪明": {
+   "pinyin": "cōngming",
+   "en": "intelligent; clever; bright",
+   "hsk": 3
+  },
+  "胖": {
+   "pinyin": "pán",
+   "en": "healthy; at ease",
+   "hsk": 3
+  },
+  "能": {
+   "pinyin": "néng",
+   "en": "can; to be able to; might possibly",
+   "hsk": 1
+  },
+  "脚": {
+   "pinyin": "jiǎo",
+   "en": "foot; leg; base (of an object)",
+   "hsk": 3
+  },
+  "脸": {
+   "pinyin": "liǎn",
+   "en": "face",
+   "hsk": 3
+  },
+  "腿": {
+   "pinyin": "tuǐ",
+   "en": "leg",
+   "hsk": 3
+  },
+  "自己": {
+   "pinyin": "zìjǐ",
+   "en": "oneself; one's own",
+   "hsk": 3
+  },
+  "自行车": {
+   "pinyin": "zìxíngchē",
+   "en": "bicycle; bike",
+   "hsk": 2
+  },
+  "舒服": {
+   "pinyin": "shūfu",
+   "en": "comfortable; feeling well",
+   "hsk": 3
+  },
+  "船": {
+   "pinyin": "chuán",
+   "en": "boat; vessel; ship",
+   "hsk": 2
+  },
+  "节日": {
+   "pinyin": "jiérì",
+   "en": "holiday; festival",
+   "hsk": 3
+  },
+  "节目": {
+   "pinyin": "jiémù",
+   "en": "program; item (on a program)",
+   "hsk": 3
+  },
+  "花": {
+   "pinyin": "huā",
+   "en": "flower; blossom; fancy pattern",
+   "hsk": 3
+  },
+  "花园": {
+   "pinyin": "huāyuán",
+   "en": "garden",
+   "hsk": 3
+  },
+  "苹果": {
+   "pinyin": "píngguǒ",
+   "en": "apple",
+   "hsk": 1
+  },
+  "茶": {
+   "pinyin": "chá",
+   "en": "tea; tea plant",
+   "hsk": 1
+  },
+  "草": {
+   "pinyin": "cǎo",
+   "en": "grass; straw; manuscript",
+   "hsk": 3
+  },
+  "药": {
+   "pinyin": "yào",
+   "en": "leaf of the iris",
+   "hsk": 2
+  },
+  "菜": {
+   "pinyin": "cài",
+   "en": "dish (type of food); vegetable; cuisine",
+   "hsk": 1
+  },
+  "菜单": {
+   "pinyin": "càidān",
+   "en": "menu",
+   "hsk": 3
+  },
+  "葡萄": {
+   "pinyin": "pútao",
+   "en": "grape",
+   "hsk": 3
+  },
+  "蓝": {
+   "pinyin": "lán",
+   "en": "blue; indigo plant",
+   "hsk": 3
+  },
+  "虽然": {
+   "pinyin": "suīrán",
+   "en": "although; even though",
+   "hsk": 3
+  },
+  "蛋糕": {
+   "pinyin": "dàngāo",
+   "en": "cake",
+   "hsk": 3
+  },
+  "行": {
+   "pinyin": "háng",
+   "en": "row; line (also xíng: to walk; OK)",
+   "hsk": 4
+  },
+  "行李箱": {
+   "pinyin": "xínglixiāng",
+   "en": "suitcase; baggage compartment; overhead bin",
+   "hsk": 3
+  },
+  "街道": {
+   "pinyin": "jiēdào",
+   "en": "street; subdistrict; residential district",
+   "hsk": 3
+  },
+  "衣服": {
+   "pinyin": "yīfu",
+   "en": "clothes",
+   "hsk": 1
+  },
+  "表演": {
+   "pinyin": "biǎoyǎn",
+   "en": "play; show; performance",
+   "hsk": 3
+  },
+  "表示": {
+   "pinyin": "biǎoshì",
+   "en": "to express; to show; to say",
+   "hsk": 3
+  },
+  "衬衫": {
+   "pinyin": "chènshān",
+   "en": "shirt; blouse",
+   "hsk": 3
+  },
+  "被": {
+   "pinyin": "bèi",
+   "en": "quilt; to cover (with); (literary) to suffer (a misfortune)",
+   "hsk": 3
+  },
+  "裙子": {
+   "pinyin": "qúnzi",
+   "en": "skirt",
+   "hsk": 3
+  },
+  "裤子": {
+   "pinyin": "kùzi",
+   "en": "pants",
+   "hsk": 3
+  },
+  "西": {
+   "pinyin": "xī",
+   "en": "west",
+   "hsk": 3
+  },
+  "西瓜": {
+   "pinyin": "xīguā",
+   "en": "watermelon",
+   "hsk": 2
+  },
+  "要": {
+   "pinyin": "yāo",
+   "en": "(bound form) to demand; to coerce",
+   "hsk": 2
+  },
+  "要求": {
+   "pinyin": "yāoqiú",
+   "en": "to request; to require; requirement",
+   "hsk": 3
+  },
+  "见": {
+   "pinyin": "jiàn",
+   "en": "to see; to meet; to appear (to be sth)"
+  },
+  "见面": {
+   "pinyin": "jiànmiàn",
+   "en": "to meet; to see each other",
+   "hsk": 3
+  },
+  "觉得": {
+   "pinyin": "juéde",
+   "en": "to think; to feel",
+   "hsk": 2
+  },
+  "角": {
+   "pinyin": "jiǎo",
+   "en": "angle; corner; horn",
+   "hsk": 3
+  },
+  "解决": {
+   "pinyin": "jiějué",
+   "en": "to solve; to resolve",
+   "hsk": 3
+  },
+  "计划": {
+   "pinyin": "jìhuà",
+   "en": "plan; project; program",
+   "hsk": 4
+  },
+  "计算": {
+   "pinyin": "jìsuàn",
+   "en": "to count; to calculate; to compute",
+   "hsk": 5
+  },
+  "认为": {
+   "pinyin": "rènwéi",
+   "en": "to believe; to think; to consider",
+   "hsk": 3
+  },
+  "认真": {
+   "pinyin": "rènzhēn",
+   "en": "conscientious; serious",
+   "hsk": 3
+  },
+  "认识": {
+   "pinyin": "rènshi",
+   "en": "to know; to recognize; to be familiar with",
+   "hsk": 1
+  },
+  "让": {
+   "pinyin": "ràng",
+   "en": "to yield; to permit; to let sb do sth",
+   "hsk": 2
+  },
+  "训练": {
+   "pinyin": "xùnliàn",
+   "en": "to train; to drill; training",
+   "hsk": 5
+  },
+  "记得": {
+   "pinyin": "jìde",
+   "en": "to remember",
+   "hsk": 3
+  },
+  "讲": {
+   "pinyin": "jiǎng",
+   "en": "to speak; to explain; to negotiate",
+   "hsk": 3
+  },
+  "设计": {
+   "pinyin": "shèjì",
+   "en": "design; to design",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "词语": {
+   "pinyin": "cíyǔ",
+   "en": "word; term (e.g. technical term); expression",
+   "hsk": 3
+  },
+  "说": {
+   "pinyin": "shuō",
+   "en": "to speak; to say",
+   "hsk": 1
+  },
+  "说话": {
+   "pinyin": "shuōhuà",
+   "en": "to speak; to say; to talk",
+   "hsk": 1
+  },
+  "请": {
+   "pinyin": "qǐng",
+   "en": "to ask; to invite; please (do sth)",
+   "hsk": 1
+  },
+  "请问": {
+   "pinyin": "qǐngwèn",
+   "en": "Excuse me, may I ask...?"
+  },
+  "读": {
+   "pinyin": "dòu",
+   "en": "comma; phrase marked by pause",
+   "hsk": 1
+  },
+  "课": {
+   "pinyin": "kè",
+   "en": "subject; course; class",
+   "hsk": 2
+  },
+  "谁": {
+   "pinyin": "shéi",
+   "en": "who; also pr.",
+   "hsk": 1
+  },
+  "调试": {
+   "pinyin": "tiáoshì",
+   "en": "to debug",
+   "topic": "Engineering"
+  },
+  "谈判": {
+   "pinyin": "tánpàn",
+   "en": "negotiation; to negotiate",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "谢谢": {
+   "pinyin": "xièxie",
+   "en": "thank you",
+   "hsk": 1
+  },
+  "贵": {
+   "pinyin": "guì",
+   "en": "expensive; noble; precious",
+   "hsk": 2
+  },
+  "走": {
+   "pinyin": "zǒu",
+   "en": "to walk; to go; to run",
+   "hsk": 2
+  },
+  "走路": {
+   "pinyin": "zǒulù",
+   "en": "to walk; to go on foot"
+  },
+  "起床": {
+   "pinyin": "qǐchuáng",
+   "en": "to get out of bed; to get up",
+   "hsk": 2
+  },
+  "超市": {
+   "pinyin": "chāoshì",
+   "en": "supermarket (abbr. for 超级市场)",
+   "hsk": 3
+  },
+  "越": {
+   "pinyin": "yuè",
+   "en": "to exceed; to climb over; to surpass",
+   "hsk": 3
+  },
+  "趋势": {
+   "pinyin": "qūshì",
+   "en": "trend",
+   "topic": "Data Analytics",
+   "hsk": 5
+  },
+  "跑步": {
+   "pinyin": "pǎobù",
+   "en": "to run; to jog; (military) to march at the double",
+   "hsk": 2
+  },
+  "跟": {
+   "pinyin": "gēn",
+   "en": "heel; to follow closely; to go with",
+   "hsk": 3
+  },
+  "路": {
+   "pinyin": "lù",
+   "en": "road; journey; route",
+   "hsk": 2
+  },
+  "跳舞": {
+   "pinyin": "tiàowǔ",
+   "en": "to dance",
+   "hsk": 2
+  },
+  "踢": {
+   "pinyin": "tī",
+   "en": "to kick; to play (e.g. soccer); (slang) butch",
+   "hsk": 2
+  },
+  "身体": {
+   "pinyin": "shēntǐ",
+   "en": "body; health",
+   "hsk": 2
+  },
+  "软件": {
+   "pinyin": "ruǎnjiàn",
+   "en": "software",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "辆": {
+   "pinyin": "liàng",
+   "en": "classifier for vehicles",
+   "hsk": 3
+  },
+  "过": {
+   "pinyin": "guo",
+   "en": "(particle: have done before)",
+   "hsk": 4
+  },
+  "过去": {
+   "pinyin": "guòqù",
+   "en": "(in the) past; former; previous",
+   "hsk": 3
+  },
+  "运动": {
+   "pinyin": "yùndòng",
+   "en": "sport; to exercise",
+   "hsk": 2
+  },
+  "运行": {
+   "pinyin": "yùnxíng",
+   "en": "to move along one's course (of celestial bodies etc)",
+   "hsk": 6
+  },
+  "近": {
+   "pinyin": "jìn",
+   "en": "near; close to; approximately",
+   "hsk": 2
+  },
+  "还": {
+   "pinyin": "hái",
+   "en": "still; also",
+   "hsk": 2
+  },
+  "还是": {
+   "pinyin": "háishi",
+   "en": "still (as before); had better; unexpectedly",
+   "hsk": 3
+  },
+  "这": {
+   "pinyin": "zhè",
+   "en": "(pronoun) this; these; (bound form) this",
+   "hsk": 1
+  },
+  "这个": {
+   "pinyin": "zhège",
+   "en": "(pronoun) this; (adjective) this"
+  },
+  "这里": {
+   "pinyin": "zhèlǐ",
+   "en": "here"
+  },
+  "进": {
+   "pinyin": "jìn",
+   "en": "to go forward; to advance; to go in",
+   "hsk": 2
+  },
+  "进行": {
+   "pinyin": "jìnxíng",
+   "en": "to advance; to conduct; underway",
+   "hsk": 4
+  },
+  "远": {
+   "pinyin": "yuǎn",
+   "en": "far; distant; remote",
+   "hsk": 2
+  },
+  "迟到": {
+   "pinyin": "chídào",
+   "en": "to arrive late",
+   "hsk": 3
+  },
+  "送": {
+   "pinyin": "sòng",
+   "en": "to send; to deliver; to transmit",
+   "hsk": 2
+  },
+  "选择": {
+   "pinyin": "xuǎnzé",
+   "en": "to choose; choice",
+   "hsk": 3
+  },
+  "遇到": {
+   "pinyin": "yùdào",
+   "en": "to meet; to run into; to come across",
+   "hsk": 3
+  },
+  "那": {
+   "pinyin": "nà",
+   "en": "(specifier) that; the; those (colloquial pr. )",
+   "hsk": 1
+  },
+  "邻居": {
+   "pinyin": "línjū",
+   "en": "neighbor; next door",
+   "hsk": 3
+  },
+  "部署": {
+   "pinyin": "bùshǔ",
+   "en": "to deploy",
+   "topic": "Engineering",
+   "hsk": 6
+  },
+  "都": {
+   "pinyin": "dōu",
+   "en": "all; both",
+   "hsk": 1
+  },
+  "里": {
+   "pinyin": "lǐ",
+   "en": "lining; interior; inside",
+   "hsk": 1
+  },
+  "重新": {
+   "pinyin": "chóngxīn",
+   "en": "again; once more; re-",
+   "hsk": 4
+  },
+  "重要": {
+   "pinyin": "zhòngyào",
+   "en": "important",
+   "hsk": 3
+  },
+  "钱": {
+   "pinyin": "qián",
+   "en": "money",
+   "hsk": 1
+  },
+  "铅笔": {
+   "pinyin": "qiānbǐ",
+   "en": "(lead) pencil",
+   "hsk": 3
+  },
+  "银行": {
+   "pinyin": "yínháng",
+   "en": "bank",
+   "hsk": 3
+  },
+  "销售": {
+   "pinyin": "xiāoshòu",
+   "en": "sales; to sell",
+   "topic": "Business",
+   "hsk": 5
+  },
+  "错": {
+   "pinyin": "cuò",
+   "en": "mistake; wrong; bad",
+   "hsk": 2
+  },
+  "锻炼": {
+   "pinyin": "duànliàn",
+   "en": "to toughen; to temper; to engage in physical exercise",
+   "hsk": 3
+  },
+  "长": {
+   "pinyin": "cháng",
+   "en": "long",
+   "hsk": 2
+  },
+  "门": {
+   "pinyin": "mén",
+   "en": "gate; door; gateway",
+   "hsk": 2
+  },
+  "问": {
+   "pinyin": "wèn",
+   "en": "to ask; to inquire",
+   "hsk": 2
+  },
+  "问题": {
+   "pinyin": "wèntí",
+   "en": "question; problem",
+   "hsk": 2
+  },
+  "阴": {
+   "pinyin": "yīn",
+   "en": "overcast (weather); cloudy; shady",
+   "hsk": 2
+  },
+  "阿姨": {
+   "pinyin": "āyí",
+   "en": "maternal aunt; step-mother; childcare worker",
+   "hsk": 3
+  },
+  "附近": {
+   "pinyin": "fùjìn",
+   "en": "nearby; neighboring; (in the) vicinity (of)",
+   "hsk": 3
+  },
+  "除了": {
+   "pinyin": "chúle",
+   "en": "besides; apart from (... also...); in addition to",
+   "hsk": 3
+  },
+  "难": {
+   "pinyin": "nán",
+   "en": "difficult (to...); problem; difficulty",
+   "hsk": 3
+  },
+  "难过": {
+   "pinyin": "nánguò",
+   "en": "to feel sad; to feel unwell; (of life) to be difficult",
+   "hsk": 3
+  },
+  "雪": {
+   "pinyin": "xuě",
+   "en": "snow; (literary) to wipe away (a humiliation etc)",
+   "hsk": 2
+  },
+  "零": {
+   "pinyin": "líng",
+   "en": "zero; nought; zero sign",
+   "hsk": 1
+  },
+  "需求": {
+   "pinyin": "xūqiú",
+   "en": "requirement; to require; (economics) demand",
+   "hsk": 6
+  },
+  "需要": {
+   "pinyin": "xūyào",
+   "en": "to need",
+   "hsk": 3
+  },
+  "非常": {
+   "pinyin": "fēicháng",
+   "en": "very; really; unusual",
+   "hsk": 2
+  },
+  "面包": {
+   "pinyin": "miànbāo",
+   "en": "bread",
+   "hsk": 3
+  },
+  "面条": {
+   "pinyin": "miàntiáo",
+   "en": "noodles",
+   "hsk": 3
+  },
+  "鞋": {
+   "pinyin": "xié",
+   "en": "shoe",
+   "hsk": 3
+  },
+  "音乐": {
+   "pinyin": "yīnyuè",
+   "en": "music",
+   "hsk": 3
+  },
+  "项目": {
+   "pinyin": "xiàngmù",
+   "en": "project",
+   "topic": "Engineering",
+   "hsk": 5
+  },
+  "顺利": {
+   "pinyin": "shùnlì",
+   "en": "smoothly; without a hitch",
+   "hsk": 4
+  },
+  "预测": {
+   "pinyin": "yùcè",
+   "en": "forecast; to predict",
+   "topic": "Data Analytics"
+  },
+  "预算": {
+   "pinyin": "yùsuàn",
+   "en": "budget",
+   "topic": "Business",
+   "hsk": 6
+  },
+  "题": {
+   "pinyin": "tí",
+   "en": "topic; problem for discussion; exam question",
+   "hsk": 2
+  },
+  "颜色": {
+   "pinyin": "yánsè",
+   "en": "color; countenance; appearance",
+   "hsk": 2
+  },
+  "飞机": {
+   "pinyin": "fēijī",
+   "en": "airplane",
+   "hsk": 1
+  },
+  "饭馆": {
+   "pinyin": "fànguǎn",
+   "en": "restaurant",
+   "hsk": 1
+  },
+  "饱": {
+   "pinyin": "bǎo",
+   "en": "to eat till full; satisfied",
+   "hsk": 3
+  },
+  "饿": {
+   "pinyin": "è",
+   "en": "to be hungry; hungry; to starve (sb)",
+   "hsk": 3
+  },
+  "香蕉": {
+   "pinyin": "xiāngjiāo",
+   "en": "banana",
+   "hsk": 3
+  },
+  "马": {
+   "pinyin": "mǎ",
+   "en": "horse; horse or cavalry piece in Chinese chess",
+   "hsk": 3
+  },
+  "马上": {
+   "pinyin": "mǎshàng",
+   "en": "at once; right away; immediately",
+   "hsk": 3
+  },
+  "骑": {
+   "pinyin": "jì",
+   "en": "(Tw) saddle horse; mounted soldier",
+   "hsk": 3
+  },
+  "高": {
+   "pinyin": "gāo",
+   "en": "high; tall; above average",
+   "hsk": 2
+  },
+  "高兴": {
+   "pinyin": "gāoxìng",
+   "en": "happy; glad; willing (to do sth)",
+   "hsk": 1
+  },
+  "鱼": {
+   "pinyin": "yú",
+   "en": "fish",
+   "hsk": 2
+  },
+  "鸟": {
+   "pinyin": "diǎo",
+   "en": "penis",
+   "hsk": 3
+  },
+  "鸡蛋": {
+   "pinyin": "jīdàn",
+   "en": "(chicken) egg; hen's egg",
+   "hsk": 2
+  },
+  "黄": {
+   "pinyin": "huáng",
+   "en": "yellow; pornographic; to fall through",
+   "hsk": 3
+  },
+  "黑": {
+   "pinyin": "hēi",
+   "en": "black; dark; sinister",
+   "hsk": 2
+  },
+  "黑板": {
+   "pinyin": "hēibǎn",
+   "en": "blackboard",
+   "hsk": 3
+  },
+  "鼻子": {
+   "pinyin": "bízi",
+   "en": "nose",
+   "hsk": 3
+  }
+ },
+ "sentences": {
+  "你好，我叫李明。": {
+   "en": "Hello, my name is Li Ming.",
+   "segments": [
+    "你好",
+    "，",
+    "我",
+    "叫",
+    "李明",
+    "。"
+   ]
+  },
+  "谢谢你的帮助。": {
+   "en": "Thank you for your help.",
+   "segments": [
+    "谢谢",
+    "你",
+    "的",
+    "帮助",
+    "。"
+   ]
+  },
+  "老师，再见！": {
+   "en": "Goodbye, teacher!",
+   "segments": [
+    "老师",
+    "，",
+    "再见",
+    "！"
+   ]
+  },
+  "我是学生。": {
+   "en": "I am a student.",
+   "segments": [
+    "我",
+    "是",
+    "学生",
+    "。"
+   ]
+  },
+  "你是哪国人？": {
+   "en": "What country are you from?",
+   "segments": [
+    "你",
+    "是",
+    "哪",
+    "国人",
+    "？"
+   ]
+  },
+  "他是我的朋友。": {
+   "en": "He is my friend.",
+   "segments": [
+    "他",
+    "是",
+    "我",
+    "的",
+    "朋友",
+    "。"
+   ]
+  },
+  "这是我的书。": {
+   "en": "This is my book.",
+   "segments": [
+    "这",
+    "是",
+    "我",
+    "的",
+    "书",
+    "。"
+   ]
+  },
+  "我不喝咖啡。": {
+   "en": "I don't drink coffee.",
+   "segments": [
+    "我",
+    "不",
+    "喝",
+    "咖啡",
+    "。"
+   ]
+  },
+  "今天天气很好。": {
+   "en": "The weather is very good today.",
+   "segments": [
+    "今天",
+    "天气",
+    "很",
+    "好",
+    "。"
+   ]
+  },
+  "这里有很多人。": {
+   "en": "There are many people here.",
+   "segments": [
+    "这里",
+    "有",
+    "很",
+    "多",
+    "人",
+    "。"
+   ]
+  },
+  "我想去中国。": {
+   "en": "I want to go to China.",
+   "segments": [
+    "我",
+    "想",
+    "去",
+    "中国",
+    "。"
+   ]
+  },
+  "我在学习汉语。": {
+   "en": "I am studying Chinese.",
+   "segments": [
+    "我",
+    "在",
+    "学习",
+    "汉语",
+    "。"
+   ]
+  },
+  "我每天学习一个小时。": {
+   "en": "I study for one hour every day.",
+   "segments": [
+    "我",
+    "每天",
+    "学习",
+    "一",
+    "个",
+    "小时",
+    "。"
+   ]
+  },
+  "我们的老师很好。": {
+   "en": "Our teacher is very nice.",
+   "segments": [
+    "我们",
+    "的",
+    "老师",
+    "很",
+    "好",
+    "。"
+   ]
+  },
+  "他是大学生。": {
+   "en": "He is a university student.",
+   "segments": [
+    "他",
+    "是",
+    "大学生",
+    "。"
+   ]
+  },
+  "她是我的好朋友。": {
+   "en": "She is my good friend.",
+   "segments": [
+    "她",
+    "是",
+    "我",
+    "的",
+    "好",
+    "朋友",
+    "。"
+   ]
+  },
+  "我喜欢吃米饭。": {
+   "en": "I like eating rice.",
+   "segments": [
+    "我",
+    "喜欢",
+    "吃",
+    "米饭",
+    "。"
+   ]
+  },
+  "你想吃什么？": {
+   "en": "What do you want to eat?",
+   "segments": [
+    "你",
+    "想",
+    "吃",
+    "什么",
+    "？"
+   ]
+  },
+  "我想喝水。": {
+   "en": "I want to drink water.",
+   "segments": [
+    "我",
+    "想",
+    "喝",
+    "水",
+    "。"
+   ]
+  },
+  "请给我一杯水。": {
+   "en": "Please give me a glass of water.",
+   "segments": [
+    "请",
+    "给",
+    "我",
+    "一",
+    "杯",
+    "水",
+    "。"
+   ]
+  },
+  "我明天去北京。": {
+   "en": "I'm going to Beijing tomorrow.",
+   "segments": [
+    "我",
+    "明天",
+    "去",
+    "北京",
+    "。"
+   ]
+  },
+  "今天是星期一。": {
+   "en": "Today is Monday.",
+   "segments": [
+    "今天",
+    "是",
+    "星期一",
+    "。"
+   ]
+  },
+  "明天见！": {
+   "en": "See you tomorrow!",
+   "segments": [
+    "明天",
+    "见",
+    "！"
+   ]
+  },
+  "这是什么？": {
+   "en": "What is this?",
+   "segments": [
+    "这",
+    "是",
+    "什么",
+    "？"
+   ]
+  },
+  "这个多少钱？": {
+   "en": "How much is this?",
+   "segments": [
+    "这个",
+    "多少",
+    "钱",
+    "？"
+   ]
+  },
+  "我没有钱了。": {
+   "en": "I have no money left.",
+   "segments": [
+    "我",
+    "没有",
+    "钱",
+    "了",
+    "。"
+   ]
+  },
+  "我家有四口人。": {
+   "en": "There are four people in my family.",
+   "segments": [
+    "我",
+    "家",
+    "有",
+    "四",
+    "口",
+    "人",
+    "。"
+   ]
+  },
+  "你在哪儿工作？": {
+   "en": "Where do you work?",
+   "segments": [
+    "你",
+    "在",
+    "哪儿",
+    "工作",
+    "？"
+   ]
+  },
+  "我喜欢看电影。": {
+   "en": "I like watching movies.",
+   "segments": [
+    "我",
+    "喜欢",
+    "看",
+    "电影",
+    "。"
+   ]
+  },
+  "你会说汉语吗？": {
+   "en": "Can you speak Chinese?",
+   "segments": [
+    "你",
+    "会",
+    "说",
+    "汉语",
+    "吗",
+    "？"
+   ]
+  },
+  "他经常帮助我。": {
+   "en": "He often helps me.",
+   "segments": [
+    "他",
+    "经常",
+    "帮助",
+    "我",
+    "。"
+   ]
+  },
+  "我在准备考试。": {
+   "en": "I'm preparing for the exam.",
+   "segments": [
+    "我",
+    "在",
+    "准备",
+    "考试",
+    "。"
+   ]
+  },
+  "明天有汉语考试。": {
+   "en": "There's a Chinese exam tomorrow.",
+   "segments": [
+    "明天",
+    "有",
+    "汉语",
+    "考试",
+    "。"
+   ]
+  },
+  "你有时间吗？": {
+   "en": "Do you have time?",
+   "segments": [
+    "你",
+    "有",
+    "时间",
+    "吗",
+    "？"
+   ]
+  },
+  "我有一个问题。": {
+   "en": "I have a question.",
+   "segments": [
+    "我",
+    "有",
+    "一",
+    "个",
+    "问题",
+    "。"
+   ]
+  },
+  "我觉得这个很有意思。": {
+   "en": "I think this is very interesting.",
+   "segments": [
+    "我",
+    "觉得",
+    "这个",
+    "很",
+    "有意思",
+    "。"
+   ]
+  },
+  "我不知道他的名字。": {
+   "en": "I don't know his name.",
+   "segments": [
+    "我",
+    "不",
+    "知道",
+    "他",
+    "的",
+    "名字",
+    "。"
+   ]
+  },
+  "电影八点开始。": {
+   "en": "The movie starts at eight.",
+   "segments": [
+    "电影",
+    "八",
+    "点",
+    "开始",
+    "。"
+   ]
+  },
+  "我们打算去上海旅游。": {
+   "en": "We plan to travel to Shanghai.",
+   "segments": [
+    "我们",
+    "打算",
+    "去",
+    "上海",
+    "旅游",
+    "。"
+   ]
+  },
+  "他在一家大公司工作。": {
+   "en": "He works at a big company.",
+   "segments": [
+    "他",
+    "在",
+    "一家",
+    "大",
+    "公司",
+    "工作",
+    "。"
+   ]
+  },
+  "这件衣服很便宜。": {
+   "en": "This piece of clothing is very cheap.",
+   "segments": [
+    "这",
+    "件",
+    "衣服",
+    "很",
+    "便宜",
+    "。"
+   ]
+  },
+  "我每天早上运动。": {
+   "en": "I exercise every morning.",
+   "segments": [
+    "我",
+    "每天",
+    "早上",
+    "运动",
+    "。"
+   ]
+  },
+  "你身体好吗？": {
+   "en": "How is your health?",
+   "segments": [
+    "你",
+    "身体",
+    "好",
+    "吗",
+    "？"
+   ]
+  },
+  "生日快乐！": {
+   "en": "Happy birthday!",
+   "segments": [
+    "生日快乐",
+    "！"
+   ]
+  },
+  "因为下雨，我没去。": {
+   "en": "Because it rained, I didn't go.",
+   "segments": [
+    "因为",
+    "下雨",
+    "，",
+    "我",
+    "没",
+    "去",
+    "。"
+   ]
+  },
+  "我很累，所以想休息。": {
+   "en": "I'm tired, so I want to rest.",
+   "segments": [
+    "我",
+    "很",
+    "累",
+    "，",
+    "所以",
+    "想",
+    "休息",
+    "。"
+   ]
+  },
+  "我已经吃饭了。": {
+   "en": "I've already eaten.",
+   "segments": [
+    "我",
+    "已经",
+    "吃饭",
+    "了",
+    "。"
+   ]
+  },
+  "我来介绍一下。": {
+   "en": "Let me introduce (them).",
+   "segments": [
+    "我",
+    "来",
+    "介绍",
+    "一下",
+    "。"
+   ]
+  },
+  "希望你喜欢。": {
+   "en": "I hope you like it.",
+   "segments": [
+    "希望",
+    "你",
+    "喜欢",
+    "。"
+   ]
+  },
+  "我们去机场吧。": {
+   "en": "Let's go to the airport.",
+   "segments": [
+    "我们",
+    "去",
+    "机场",
+    "吧",
+    "。"
+   ]
+  },
+  "我的房间很小。": {
+   "en": "My room is very small.",
+   "segments": [
+    "我",
+    "的",
+    "房间",
+    "很",
+    "小",
+    "。"
+   ]
+  },
+  "我的手机没电了。": {
+   "en": "My phone is out of battery.",
+   "segments": [
+    "我",
+    "的",
+    "手机",
+    "没",
+    "电",
+    "了",
+    "。"
+   ]
+  },
+  "这个字是什么意思？": {
+   "en": "What does this character mean?",
+   "segments": [
+    "这个",
+    "字",
+    "是",
+    "什么",
+    "意思",
+    "？"
+   ]
+  },
+  "请告诉我你的电话号码。": {
+   "en": "Please tell me your phone number.",
+   "segments": [
+    "请",
+    "告诉",
+    "我",
+    "你",
+    "的",
+    "电话",
+    "号码",
+    "。"
+   ]
+  },
+  "我们一起去吧。": {
+   "en": "Let's go together.",
+   "segments": [
+    "我们",
+    "一起",
+    "去",
+    "吧",
+    "。"
+   ]
+  },
+  "这个问题很难解决。": {
+   "en": "This problem is hard to solve.",
+   "segments": [
+    "这个",
+    "问题",
+    "很",
+    "难",
+    "解决",
+    "。"
+   ]
+  },
+  "她工作很认真。": {
+   "en": "She works very conscientiously.",
+   "segments": [
+    "她",
+    "工作",
+    "很",
+    "认真",
+    "。"
+   ]
+  },
+  "请检查一下你的作业。": {
+   "en": "Please check your homework.",
+   "segments": [
+    "请",
+    "检查",
+    "一下",
+    "你",
+    "的",
+    "作业",
+    "。"
+   ]
+  },
+  "这里的环境很好。": {
+   "en": "The environment here is very nice.",
+   "segments": [
+    "这里",
+    "的",
+    "环境",
+    "很",
+    "好",
+    "。"
+   ]
+  },
+  "我经常去图书馆。": {
+   "en": "I often go to the library.",
+   "segments": [
+    "我",
+    "经常",
+    "去",
+    "图书馆",
+    "。"
+   ]
+  },
+  "你可以选择一个。": {
+   "en": "You can choose one.",
+   "segments": [
+    "你",
+    "可以",
+    "选择",
+    "一",
+    "个",
+    "。"
+   ]
+  },
+  "我需要你的帮助。": {
+   "en": "I need your help.",
+   "segments": [
+    "我",
+    "需要",
+    "你",
+    "的",
+    "帮助",
+    "。"
+   ]
+  },
+  "会议三点开始。": {
+   "en": "The meeting starts at three.",
+   "segments": [
+    "会议",
+    "三",
+    "点",
+    "开始",
+    "。"
+   ]
+  },
+  "我已经完成了作业。": {
+   "en": "I've already finished my homework.",
+   "segments": [
+    "我",
+    "已经",
+    "完成",
+    "了",
+    "作业",
+    "。"
+   ]
+  },
+  "这个问题很简单。": {
+   "en": "This question is very simple.",
+   "segments": [
+    "这个",
+    "问题",
+    "很",
+    "简单",
+    "。"
+   ]
+  },
+  "健康非常重要。": {
+   "en": "Health is very important.",
+   "segments": [
+    "健康",
+    "非常",
+    "重要",
+    "。"
+   ]
+  },
+  "你周末打算做什么？": {
+   "en": "What do you plan to do this weekend?",
+   "segments": [
+    "你",
+    "周末",
+    "打算",
+    "做",
+    "什么",
+    "？"
+   ]
+  },
+  "天气影响了我们的计划。": {
+   "en": "The weather affected our plans.",
+   "segments": [
+    "天气",
+    "影响",
+    "了",
+    "我们",
+    "的",
+    "计划",
+    "。"
+   ]
+  },
+  "我发现了一个问题。": {
+   "en": "I found a problem.",
+   "segments": [
+    "我",
+    "发现",
+    "了",
+    "一",
+    "个",
+    "问题",
+    "。"
+   ]
+  },
+  "这是一个好机会。": {
+   "en": "This is a good opportunity.",
+   "segments": [
+    "这",
+    "是",
+    "一",
+    "个",
+    "好",
+    "机会",
+    "。"
+   ]
+  },
+  "我习惯早上喝咖啡。": {
+   "en": "I'm used to drinking coffee in the morning.",
+   "segments": [
+    "我",
+    "习惯",
+    "早上",
+    "喝",
+    "咖啡",
+    "。"
+   ]
+  },
+  "谢谢你关心我。": {
+   "en": "Thank you for caring about me.",
+   "segments": [
+    "谢谢",
+    "你",
+    "关心",
+    "我",
+    "。"
+   ]
+  },
+  "我同意你的看法。": {
+   "en": "I agree with your view.",
+   "segments": [
+    "我",
+    "同意",
+    "你",
+    "的",
+    "看法",
+    "。"
+   ]
+  },
+  "你应该早点休息。": {
+   "en": "You should get some rest earlier.",
+   "segments": [
+    "你",
+    "应该",
+    "早点",
+    "休息",
+    "。"
+   ]
+  },
+  "我对中国历史很感兴趣。": {
+   "en": "I'm very interested in Chinese history.",
+   "segments": [
+    "我",
+    "对",
+    "中国",
+    "历史",
+    "很",
+    "感兴趣",
+    "。"
+   ]
+  },
+  "我喜欢中国文化。": {
+   "en": "I like Chinese culture.",
+   "segments": [
+    "我",
+    "喜欢",
+    "中国",
+    "文化",
+    "。"
+   ]
+  },
+  "世界很大。": {
+   "en": "The world is very big.",
+   "segments": [
+    "世界",
+    "很",
+    "大",
+    "。"
+   ]
+  },
+  "客人对服务很满意。": {
+   "en": "The guests are very satisfied with the service.",
+   "segments": [
+    "客人",
+    "对",
+    "服务",
+    "很",
+    "满意",
+    "。"
+   ]
+  },
+  "我想提高我的汉语水平。": {
+   "en": "I want to improve my Chinese level.",
+   "segments": [
+    "我",
+    "想",
+    "提高",
+    "我",
+    "的",
+    "汉语",
+    "水平",
+    "。"
+   ]
+  },
+  "请给我发电子邮件。": {
+   "en": "Please send me an email.",
+   "segments": [
+    "请",
+    "给",
+    "我",
+    "发",
+    "电子邮件",
+    "。"
+   ]
+  },
+  "她是一名软件工程师。": {
+   "en": "She is a software engineer.",
+   "segments": [
+    "她",
+    "是",
+    "一",
+    "名",
+    "软件",
+    "工程师",
+    "。"
+   ]
+  },
+  "这个软件很好用。": {
+   "en": "This software is easy to use.",
+   "segments": [
+    "这个",
+    "软件",
+    "很",
+    "好用",
+    "。"
+   ]
+  },
+  "硬件出了问题。": {
+   "en": "Something went wrong with the hardware.",
+   "segments": [
+    "硬件",
+    "出",
+    "了",
+    "问题",
+    "。"
+   ]
+  },
+  "我们需要重新设计这个系统。": {
+   "en": "We need to redesign this system.",
+   "segments": [
+    "我们",
+    "需要",
+    "重新",
+    "设计",
+    "这个",
+    "系统",
+    "。"
+   ]
+  },
+  "系统正在升级。": {
+   "en": "The system is being upgraded.",
+   "segments": [
+    "系统",
+    "正在",
+    "升级",
+    "。"
+   ]
+  },
+  "上线以前要先测试。": {
+   "en": "We must test before going live.",
+   "segments": [
+    "上线",
+    "以前",
+    "要",
+    "先",
+    "测试",
+    "。"
+   ]
+  },
+  "请帮我看一下这段代码。": {
+   "en": "Please take a look at this code for me.",
+   "segments": [
+    "请",
+    "帮",
+    "我",
+    "看",
+    "一下",
+    "这",
+    "段",
+    "代码",
+    "。"
+   ]
+  },
+  "这个程序运行得很快。": {
+   "en": "This program runs very fast.",
+   "segments": [
+    "这个",
+    "程序",
+    "运行",
+    "得",
+    "很",
+    "快",
+    "。"
+   ]
+  },
+  "数据保存在数据库里。": {
+   "en": "The data is stored in the database.",
+   "segments": [
+    "数据",
+    "保存",
+    "在",
+    "数据库",
+    "里",
+    "。"
+   ]
+  },
+  "服务器现在很稳定。": {
+   "en": "The server is very stable now.",
+   "segments": [
+    "服务器",
+    "现在",
+    "很",
+    "稳定",
+    "。"
+   ]
+  },
+  "网络有点儿慢。": {
+   "en": "The network is a bit slow.",
+   "segments": [
+    "网络",
+    "有点儿",
+    "慢",
+    "。"
+   ]
+  },
+  "我们发现了一个安全漏洞。": {
+   "en": "We found a security vulnerability.",
+   "segments": [
+    "我们",
+    "发现",
+    "了",
+    "一",
+    "个",
+    "安全",
+    "漏洞",
+    "。"
+   ]
+  },
+  "新版本今天晚上部署。": {
+   "en": "The new version deploys tonight.",
+   "segments": [
+    "新",
+    "版本",
+    "今天",
+    "晚上",
+    "部署",
+    "。"
+   ]
+  },
+  "请更新到最新版本。": {
+   "en": "Please update to the latest version.",
+   "segments": [
+    "请",
+    "更新",
+    "到",
+    "最新",
+    "版本",
+    "。"
+   ]
+  },
+  "这个功能很实用。": {
+   "en": "This feature is very practical.",
+   "segments": [
+    "这个",
+    "功能",
+    "很",
+    "实用",
+    "。"
+   ]
+  },
+  "这个接口需要更新文档。": {
+   "en": "This API's documentation needs updating.",
+   "segments": [
+    "这个",
+    "接口",
+    "需要",
+    "更新",
+    "文档",
+    "。"
+   ]
+  },
+  "我花了两个小时调试程序。": {
+   "en": "I spent two hours debugging the program.",
+   "segments": [
+    "我",
+    "花",
+    "了",
+    "两",
+    "个",
+    "小时",
+    "调试",
+    "程序",
+    "。"
+   ]
+  },
+  "我们的系统架构很清楚。": {
+   "en": "Our system architecture is very clear.",
+   "segments": [
+    "我们",
+    "的",
+    "系统",
+    "架构",
+    "很",
+    "清楚",
+    "。"
+   ]
+  },
+  "新工具提高了效率。": {
+   "en": "The new tool improved efficiency.",
+   "segments": [
+    "新",
+    "工具",
+    "提高",
+    "了",
+    "效率",
+    "。"
+   ]
+  },
+  "这个项目下个月完成。": {
+   "en": "This project will be completed next month.",
+   "segments": [
+    "这个",
+    "项目",
+    "下个月",
+    "完成",
+    "。"
+   ]
+  },
+  "他对商业很感兴趣。": {
+   "en": "He is very interested in business.",
+   "segments": [
+    "他",
+    "对",
+    "商业",
+    "很",
+    "感兴趣",
+    "。"
+   ]
+  },
+  "我们要先了解客户的需求。": {
+   "en": "We need to understand the client's needs first.",
+   "segments": [
+    "我们",
+    "要",
+    "先",
+    "了解",
+    "客户",
+    "的",
+    "需求",
+    "。"
+   ]
+  },
+  "双方已经签了合同。": {
+   "en": "Both parties have signed the contract.",
+   "segments": [
+    "双方",
+    "已经",
+    "签",
+    "了",
+    "合同",
+    "。"
+   ]
+  },
+  "中国市场很大。": {
+   "en": "The Chinese market is very big.",
+   "segments": [
+    "中国",
+    "市场",
+    "很",
+    "大",
+    "。"
+   ]
+  },
+  "这个价格比较合理。": {
+   "en": "This price is fairly reasonable.",
+   "segments": [
+    "这个",
+    "价格",
+    "比较",
+    "合理",
+    "。"
+   ]
+  },
+  "今年的销售增长了百分之十。": {
+   "en": "This year's sales grew by ten percent.",
+   "segments": [
+    "今年",
+    "的",
+    "销售",
+    "增长",
+    "了",
+    "百分之",
+    "十",
+    "。"
+   ]
+  },
+  "公司的利润提高了。": {
+   "en": "The company's profit increased.",
+   "segments": [
+    "公司",
+    "的",
+    "利润",
+    "提高",
+    "了",
+    "。"
+   ]
+  },
+  "他们打算投资新项目。": {
+   "en": "They plan to invest in a new project.",
+   "segments": [
+    "他们",
+    "打算",
+    "投资",
+    "新",
+    "项目",
+    "。"
+   ]
+  },
+  "谈判进行得很顺利。": {
+   "en": "The negotiation went smoothly.",
+   "segments": [
+    "谈判",
+    "进行",
+    "得",
+    "很",
+    "顺利",
+    "。"
+   ]
+  },
+  "希望我们合作愉快！": {
+   "en": "Here’s to a great partnership!",
+   "segments": [
+    "希望",
+    "我们",
+    "合作",
+    "愉快",
+    "！"
+   ]
+  },
+  "会议室在三楼。": {
+   "en": "The meeting room is on the third floor.",
+   "segments": [
+    "会议室",
+    "在",
+    "三",
+    "楼",
+    "。"
+   ]
+  },
+  "我们经理今天出差了。": {
+   "en": "Our manager is on a business trip today.",
+   "segments": [
+    "我们",
+    "经理",
+    "今天",
+    "出差",
+    "了",
+    "。"
+   ]
+  },
+  "我下周去上海出差。": {
+   "en": "I'm going to Shanghai on business next week.",
+   "segments": [
+    "我",
+    "下周",
+    "去",
+    "上海",
+    "出差",
+    "。"
+   ]
+  },
+  "这是我的名片。": {
+   "en": "This is my business card.",
+   "segments": [
+    "这",
+    "是",
+    "我",
+    "的",
+    "名片",
+    "。"
+   ]
+  },
+  "这个项目的预算不够。": {
+   "en": "This project's budget isn't enough.",
+   "segments": [
+    "这个",
+    "项目",
+    "的",
+    "预算",
+    "不够",
+    "。"
+   ]
+  },
+  "公司需要新的战略。": {
+   "en": "The company needs a new strategy.",
+   "segments": [
+    "公司",
+    "需要",
+    "新",
+    "的",
+    "战略",
+    "。"
+   ]
+  },
+  "市场竞争很激烈。": {
+   "en": "Market competition is fierce.",
+   "segments": [
+    "市场",
+    "竞争",
+    "很",
+    "激烈",
+    "。"
+   ]
+  },
+  "这个品牌很有名。": {
+   "en": "This brand is very famous.",
+   "segments": [
+    "这个",
+    "品牌",
+    "很",
+    "有名",
+    "。"
+   ]
+  },
+  "我明天交报告。": {
+   "en": "I'll hand in the report tomorrow.",
+   "segments": [
+    "我",
+    "明天",
+    "交",
+    "报告",
+    "。"
+   ]
+  },
+  "公司的收入稳定增长。": {
+   "en": "The company's revenue is growing steadily.",
+   "segments": [
+    "公司",
+    "的",
+    "收入",
+    "稳定",
+    "增长",
+    "。"
+   ]
+  },
+  "我们需要更多的数据。": {
+   "en": "We need more data.",
+   "segments": [
+    "我们",
+    "需要",
+    "更",
+    "多",
+    "的",
+    "数据",
+    "。"
+   ]
+  },
+  "他在分析销售数据。": {
+   "en": "He is analyzing the sales data.",
+   "segments": [
+    "他",
+    "在",
+    "分析",
+    "销售",
+    "数据",
+    "。"
+   ]
+  },
+  "我学过统计学。": {
+   "en": "I have studied statistics.",
+   "segments": [
+    "我",
+    "学",
+    "过",
+    "统计学",
+    "。"
+   ]
+  },
+  "这个图表很清楚。": {
+   "en": "This chart is very clear.",
+   "segments": [
+    "这个",
+    "图表",
+    "很",
+    "清楚",
+    "。"
+   ]
+  },
+  "数据显示上升的趋势。": {
+   "en": "The data shows an upward trend.",
+   "segments": [
+    "数据",
+    "显示",
+    "上升",
+    "的",
+    "趋势",
+    "。"
+   ]
+  },
+  "请计算平均值。": {
+   "en": "Please calculate the average.",
+   "segments": [
+    "请",
+    "计算",
+    "平均值",
+    "。"
+   ]
+  },
+  "这个样本太小了。": {
+   "en": "This sample is too small.",
+   "segments": [
+    "这个",
+    "样本",
+    "太",
+    "小",
+    "了",
+    "。"
+   ]
+  },
+  "我们训练了一个新模型。": {
+   "en": "We trained a new model.",
+   "segments": [
+    "我们",
+    "训练",
+    "了",
+    "一",
+    "个",
+    "新",
+    "模型",
+    "。"
+   ]
+  },
+  "模型预测明年会增长。": {
+   "en": "The model predicts growth next year.",
+   "segments": [
+    "模型",
+    "预测",
+    "明年",
+    "会",
+    "增长",
+    "。"
+   ]
+  },
+  "这是最重要的指标。": {
+   "en": "This is the most important metric.",
+   "segments": [
+    "这",
+    "是",
+    "最",
+    "重要",
+    "的",
+    "指标",
+    "。"
+   ]
+  },
+  "数据可视化让结果更清楚。": {
+   "en": "Data visualization makes results clearer.",
+   "segments": [
+    "数据",
+    "可视化",
+    "让",
+    "结果",
+    "更",
+    "清楚",
+    "。"
+   ]
+  },
+  "结果和我们想的一样。": {
+   "en": "The result is just what we expected.",
+   "segments": [
+    "结果",
+    "和",
+    "我们",
+    "想",
+    "的",
+    "一样",
+    "。"
+   ]
+  },
+  "请用百分比表示。": {
+   "en": "Please express it as a percentage.",
+   "segments": [
+    "请",
+    "用",
+    "百分比",
+    "表示",
+    "。"
+   ]
+  },
+  "用户数量增长很快。": {
+   "en": "The number of users is growing fast.",
+   "segments": [
+    "用户",
+    "数量",
+    "增长",
+    "很",
+    "快",
+    "。"
+   ]
+  },
+  "这两个变量有很强的相关性。": {
+   "en": "These two variables are strongly correlated.",
+   "segments": [
+    "这",
+    "两",
+    "个",
+    "变量",
+    "有",
+    "很",
+    "强",
+    "的",
+    "相关性",
+    "。"
+   ]
+  },
+  "我们需要控制这个变量。": {
+   "en": "We need to control this variable.",
+   "segments": [
+    "我们",
+    "需要",
+    "控制",
+    "这个",
+    "变量",
+    "。"
+   ]
+  },
+  "这个数据集有一百万行。": {
+   "en": "This dataset has one million rows.",
+   "segments": [
+    "这个",
+    "数据集",
+    "有",
+    "一百万",
+    "行",
+    "。"
+   ]
+  },
+  "分析以前要先清洗数据。": {
+   "en": "Data must be cleaned before analysis.",
+   "segments": [
+    "分析",
+    "以前",
+    "要",
+    "先",
+    "清洗",
+    "数据",
+    "。"
+   ]
+  },
+  "经理每天看仪表盘。": {
+   "en": "The manager checks the dashboard every day.",
+   "segments": [
+    "经理",
+    "每天",
+    "看",
+    "仪表盘",
+    "。"
+   ]
+  },
+  "这个查询运行得很慢。": {
+   "en": "This query runs very slowly.",
+   "segments": [
+    "这个",
+    "查询",
+    "运行",
+    "得",
+    "很",
+    "慢",
+    "。"
+   ]
+  },
+  "你好！你叫什么名字？": {
+   "en": "Hello! What's your name?",
+   "segments": [
+    "你好",
+    "！",
+    "你",
+    "叫",
+    "什么",
+    "名字",
+    "？"
+   ]
+  },
+  "你好！我叫王小明。你呢？": {
+   "en": "Hello! My name is Wang Xiaoming. And you?",
+   "segments": [
+    "你好",
+    "！",
+    "我",
+    "叫",
+    "王小明",
+    "。",
+    "你",
+    "呢",
+    "？"
+   ]
+  },
+  "我叫安娜。我是美国人。": {
+   "en": "My name is Anna. I'm American.",
+   "segments": [
+    "我",
+    "叫",
+    "安娜",
+    "。",
+    "我",
+    "是",
+    "美国",
+    "人",
+    "。"
+   ]
+  },
+  "很高兴认识你！": {
+   "en": "Nice to meet you!",
+   "segments": [
+    "很",
+    "高兴",
+    "认识",
+    "你",
+    "！"
+   ]
+  },
+  "我也很高兴认识你。": {
+   "en": "Nice to meet you too.",
+   "segments": [
+    "我",
+    "也",
+    "很",
+    "高兴",
+    "认识",
+    "你",
+    "。"
+   ]
+  },
+  "你好，你想吃什么？": {
+   "en": "Hello, what would you like to eat?",
+   "segments": [
+    "你好",
+    "，",
+    "你",
+    "想",
+    "吃",
+    "什么",
+    "？"
+   ]
+  },
+  "我要一碗牛肉面。": {
+   "en": "I'd like a bowl of beef noodles.",
+   "segments": [
+    "我",
+    "要",
+    "一",
+    "碗",
+    "牛肉面",
+    "。"
+   ]
+  },
+  "你想喝什么？": {
+   "en": "What would you like to drink?",
+   "segments": [
+    "你",
+    "想",
+    "喝",
+    "什么",
+    "？"
+   ]
+  },
+  "一杯茶，谢谢。": {
+   "en": "A cup of tea, thanks.",
+   "segments": [
+    "一",
+    "杯",
+    "茶",
+    "，",
+    "谢谢",
+    "。"
+   ]
+  },
+  "好的，一共三十五块。": {
+   "en": "OK, that's 35 yuan in total.",
+   "segments": [
+    "好的",
+    "，",
+    "一共",
+    "三十五",
+    "块",
+    "。"
+   ]
+  },
+  "这件衣服多少钱？": {
+   "en": "How much is this jacket?",
+   "segments": [
+    "这",
+    "件",
+    "衣服",
+    "多少",
+    "钱",
+    "？"
+   ]
+  },
+  "两百块。": {
+   "en": "200 yuan.",
+   "segments": [
+    "两百",
+    "块",
+    "。"
+   ]
+  },
+  "太贵了！便宜一点儿吧。": {
+   "en": "Too expensive! Make it a little cheaper.",
+   "segments": [
+    "太",
+    "贵",
+    "了",
+    "！",
+    "便宜",
+    "一点儿",
+    "吧",
+    "。"
+   ]
+  },
+  "好吧，一百八十块。": {
+   "en": "Alright, 180 yuan.",
+   "segments": [
+    "好",
+    "吧",
+    "，",
+    "一百八十",
+    "块",
+    "。"
+   ]
+  },
+  "好，我买了。": {
+   "en": "OK, I'll take it.",
+   "segments": [
+    "好",
+    "，",
+    "我",
+    "买",
+    "了",
+    "。"
+   ]
+  },
+  "请问，地铁站在哪儿？": {
+   "en": "Excuse me, where is the subway station?",
+   "segments": [
+    "请问",
+    "，",
+    "地铁站",
+    "在",
+    "哪儿",
+    "？"
+   ]
+  },
+  "一直往前走，然后往左拐。": {
+   "en": "Go straight ahead, then turn left.",
+   "segments": [
+    "一直",
+    "往前",
+    "走",
+    "，",
+    "然后",
+    "往",
+    "左",
+    "拐",
+    "。"
+   ]
+  },
+  "远不远？": {
+   "en": "Is it far?",
+   "segments": [
+    "远",
+    "不",
+    "远",
+    "？"
+   ]
+  },
+  "不远，走路五分钟。": {
+   "en": "Not far, it's a five-minute walk.",
+   "segments": [
+    "不",
+    "远",
+    "，",
+    "走路",
+    "五",
+    "分钟",
+    "。"
+   ]
+  },
+  "谢谢你！": {
+   "en": "Thank you!",
+   "segments": [
+    "谢谢",
+    "你",
+    "！"
+   ]
+  },
+  "不客气。": {
+   "en": "You're welcome.",
+   "segments": [
+    "不客气",
+    "。"
+   ]
+  },
+  "早上好！今天的会议几点开始？": {
+   "en": "Good morning! What time does today's meeting start?",
+   "segments": [
+    "早上好",
+    "！",
+    "今天",
+    "的",
+    "会议",
+    "几点",
+    "开始",
+    "？"
+   ]
+  },
+  "十点开始，在三楼会议室。": {
+   "en": "At ten, in the meeting room on the third floor.",
+   "segments": [
+    "十",
+    "点",
+    "开始",
+    "，",
+    "在",
+    "三",
+    "楼",
+    "会议室",
+    "。"
+   ]
+  },
+  "我需要准备什么？": {
+   "en": "What do I need to prepare?",
+   "segments": [
+    "我",
+    "需要",
+    "准备",
+    "什么",
+    "？"
+   ]
+  },
+  "请准备一下上个月的销售数据。": {
+   "en": "Please prepare last month's sales data.",
+   "segments": [
+    "请",
+    "准备",
+    "一下",
+    "上个月",
+    "的",
+    "销售",
+    "数据",
+    "。"
+   ]
+  },
+  "好的，没问题。": {
+   "en": "OK, no problem.",
+   "segments": [
+    "好的",
+    "，",
+    "没",
+    "问题",
+    "。"
+   ]
+  },
+  "新版本有一个漏洞。": {
+   "en": "The new version has a bug.",
+   "segments": [
+    "新",
+    "版本",
+    "有",
+    "一",
+    "个",
+    "漏洞",
+    "。"
+   ]
+  },
+  "什么问题？": {
+   "en": "What's the problem?",
+   "segments": [
+    "什么",
+    "问题",
+    "？"
+   ]
+  },
+  "用户不能登录。": {
+   "en": "Users can't log in.",
+   "segments": [
+    "用户",
+    "不能",
+    "登录",
+    "。"
+   ]
+  },
+  "我马上调试一下。": {
+   "en": "I'll debug it right away.",
+   "segments": [
+    "我",
+    "马上",
+    "调试",
+    "一下",
+    "。"
+   ]
+  },
+  "谢谢，今天能解决吗？": {
+   "en": "Thanks. Can it be fixed today?",
+   "segments": [
+    "谢谢",
+    "，",
+    "今天",
+    "能",
+    "解决",
+    "吗",
+    "？"
+   ]
+  },
+  "应该可以。": {
+   "en": "It should be.",
+   "segments": [
+    "应该",
+    "可以",
+    "。"
+   ]
+  }
+ }
+}

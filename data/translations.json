@@ -1,0 +1,711 @@
+{
+ "about": "Meanings of the deck words in other languages, shown in tooltips and on flashcards. Add a language under \"languages\" and a key for it on each word; words without one fall back to English.",
+ "languages": {
+  "en": "English",
+  "fr": "Français",
+  "es": "Español",
+  "de": "Deutsch"
+ },
+ "words": {
+  "你好": {
+   "fr": "bonjour",
+   "es": "hola",
+   "de": "hallo"
+  },
+  "谢谢": {
+   "fr": "merci",
+   "es": "gracias",
+   "de": "danke"
+  },
+  "再见": {
+   "fr": "au revoir",
+   "es": "adiós",
+   "de": "auf Wiedersehen"
+  },
+  "我": {
+   "fr": "je; moi",
+   "es": "yo; me",
+   "de": "ich; mich"
+  },
+  "你": {
+   "fr": "tu; toi",
+   "es": "tú",
+   "de": "du"
+  },
+  "他": {
+   "fr": "il; lui",
+   "es": "él",
+   "de": "er; ihn"
+  },
+  "是": {
+   "fr": "être",
+   "es": "ser; estar",
+   "de": "sein"
+  },
+  "不": {
+   "fr": "ne… pas; non",
+   "es": "no",
+   "de": "nicht; nein"
+  },
+  "好": {
+   "fr": "bon; bien",
+   "es": "bueno; bien",
+   "de": "gut"
+  },
+  "人": {
+   "fr": "personne; gens",
+   "es": "persona; gente",
+   "de": "Mensch; Leute"
+  },
+  "中国": {
+   "fr": "Chine",
+   "es": "China",
+   "de": "China"
+  },
+  "汉语": {
+   "fr": "chinois (langue)",
+   "es": "chino (idioma)",
+   "de": "Chinesisch (Sprache)"
+  },
+  "学习": {
+   "fr": "étudier; apprendre",
+   "es": "estudiar; aprender",
+   "de": "lernen; studieren"
+  },
+  "老师": {
+   "fr": "professeur",
+   "es": "profesor",
+   "de": "Lehrer"
+  },
+  "学生": {
+   "fr": "étudiant; élève",
+   "es": "estudiante; alumno",
+   "de": "Schüler; Student"
+  },
+  "朋友": {
+   "fr": "ami",
+   "es": "amigo",
+   "de": "Freund"
+  },
+  "喜欢": {
+   "fr": "aimer",
+   "es": "gustar",
+   "de": "mögen"
+  },
+  "吃": {
+   "fr": "manger",
+   "es": "comer",
+   "de": "essen"
+  },
+  "喝": {
+   "fr": "boire",
+   "es": "beber",
+   "de": "trinken"
+  },
+  "水": {
+   "fr": "eau",
+   "es": "agua",
+   "de": "Wasser"
+  },
+  "去": {
+   "fr": "aller",
+   "es": "ir",
+   "de": "gehen"
+  },
+  "今天": {
+   "fr": "aujourd'hui",
+   "es": "hoy",
+   "de": "heute"
+  },
+  "明天": {
+   "fr": "demain",
+   "es": "mañana",
+   "de": "morgen"
+  },
+  "什么": {
+   "fr": "quoi; quel",
+   "es": "qué",
+   "de": "was"
+  },
+  "多少": {
+   "fr": "combien",
+   "es": "cuánto",
+   "de": "wie viel"
+  },
+  "钱": {
+   "fr": "argent",
+   "es": "dinero",
+   "de": "Geld"
+  },
+  "家": {
+   "fr": "maison; famille",
+   "es": "casa; familia",
+   "de": "Zuhause; Familie"
+  },
+  "工作": {
+   "fr": "travail; travailler",
+   "es": "trabajo; trabajar",
+   "de": "Arbeit; arbeiten"
+  },
+  "看": {
+   "fr": "regarder; lire",
+   "es": "mirar; ver; leer",
+   "de": "schauen; lesen"
+  },
+  "说": {
+   "fr": "parler; dire",
+   "es": "hablar; decir",
+   "de": "sprechen; sagen"
+  },
+  "帮助": {
+   "fr": "aider; aide",
+   "es": "ayudar; ayuda",
+   "de": "helfen; Hilfe"
+  },
+  "准备": {
+   "fr": "préparer",
+   "es": "preparar",
+   "de": "vorbereiten"
+  },
+  "考试": {
+   "fr": "examen",
+   "es": "examen",
+   "de": "Prüfung"
+  },
+  "时间": {
+   "fr": "temps",
+   "es": "tiempo",
+   "de": "Zeit"
+  },
+  "问题": {
+   "fr": "question; problème",
+   "es": "pregunta; problema",
+   "de": "Frage; Problem"
+  },
+  "觉得": {
+   "fr": "penser; trouver",
+   "es": "creer; sentir",
+   "de": "finden; meinen"
+  },
+  "知道": {
+   "fr": "savoir",
+   "es": "saber",
+   "de": "wissen"
+  },
+  "开始": {
+   "fr": "commencer",
+   "es": "empezar",
+   "de": "anfangen"
+  },
+  "旅游": {
+   "fr": "voyager; tourisme",
+   "es": "viajar; turismo",
+   "de": "reisen; Tourismus"
+  },
+  "公司": {
+   "fr": "entreprise",
+   "es": "empresa",
+   "de": "Firma"
+  },
+  "便宜": {
+   "fr": "bon marché",
+   "es": "barato",
+   "de": "billig"
+  },
+  "运动": {
+   "fr": "sport; faire du sport",
+   "es": "deporte; hacer ejercicio",
+   "de": "Sport; Sport treiben"
+  },
+  "身体": {
+   "fr": "corps; santé",
+   "es": "cuerpo; salud",
+   "de": "Körper; Gesundheit"
+  },
+  "快乐": {
+   "fr": "heureux",
+   "es": "feliz",
+   "de": "glücklich"
+  },
+  "因为": {
+   "fr": "parce que",
+   "es": "porque",
+   "de": "weil"
+  },
+  "所以": {
+   "fr": "donc",
+   "es": "por eso",
+   "de": "deshalb"
+  },
+  "已经": {
+   "fr": "déjà",
+   "es": "ya",
+   "de": "schon"
+  },
+  "介绍": {
+   "fr": "présenter",
+   "es": "presentar",
+   "de": "vorstellen"
+  },
+  "希望": {
+   "fr": "espérer; espoir",
+   "es": "esperar; esperanza",
+   "de": "hoffen; Hoffnung"
+  },
+  "机场": {
+   "fr": "aéroport",
+   "es": "aeropuerto",
+   "de": "Flughafen"
+  },
+  "房间": {
+   "fr": "chambre; pièce",
+   "es": "habitación",
+   "de": "Zimmer"
+  },
+  "手机": {
+   "fr": "téléphone portable",
+   "es": "teléfono móvil",
+   "de": "Handy"
+  },
+  "意思": {
+   "fr": "sens; signification",
+   "es": "significado",
+   "de": "Bedeutung"
+  },
+  "告诉": {
+   "fr": "dire; raconter",
+   "es": "decir; contar",
+   "de": "sagen; erzählen"
+  },
+  "一起": {
+   "fr": "ensemble",
+   "es": "juntos",
+   "de": "zusammen"
+  },
+  "解决": {
+   "fr": "résoudre",
+   "es": "resolver",
+   "de": "lösen"
+  },
+  "认真": {
+   "fr": "sérieux; consciencieux",
+   "es": "serio; concienzudo",
+   "de": "gewissenhaft; ernsthaft"
+  },
+  "检查": {
+   "fr": "vérifier; contrôler",
+   "es": "revisar; comprobar",
+   "de": "prüfen; kontrollieren"
+  },
+  "环境": {
+   "fr": "environnement",
+   "es": "entorno; medio ambiente",
+   "de": "Umwelt; Umgebung"
+  },
+  "经常": {
+   "fr": "souvent",
+   "es": "a menudo",
+   "de": "oft"
+  },
+  "选择": {
+   "fr": "choisir; choix",
+   "es": "elegir; elección",
+   "de": "wählen; Wahl"
+  },
+  "需要": {
+   "fr": "avoir besoin de",
+   "es": "necesitar",
+   "de": "brauchen"
+  },
+  "会议": {
+   "fr": "réunion",
+   "es": "reunión",
+   "de": "Besprechung; Konferenz"
+  },
+  "完成": {
+   "fr": "terminer; achever",
+   "es": "completar; terminar",
+   "de": "beenden; abschließen"
+  },
+  "简单": {
+   "fr": "simple",
+   "es": "sencillo",
+   "de": "einfach"
+  },
+  "重要": {
+   "fr": "important",
+   "es": "importante",
+   "de": "wichtig"
+  },
+  "打算": {
+   "fr": "prévoir; avoir l'intention de",
+   "es": "planear; tener la intención de",
+   "de": "vorhaben; planen"
+  },
+  "影响": {
+   "fr": "influencer; influence",
+   "es": "afectar; influencia",
+   "de": "beeinflussen; Einfluss"
+  },
+  "发现": {
+   "fr": "découvrir",
+   "es": "descubrir",
+   "de": "entdecken"
+  },
+  "机会": {
+   "fr": "occasion; opportunité",
+   "es": "oportunidad",
+   "de": "Gelegenheit; Chance"
+  },
+  "习惯": {
+   "fr": "habitude; être habitué à",
+   "es": "costumbre; estar acostumbrado",
+   "de": "Gewohnheit; gewohnt sein"
+  },
+  "关心": {
+   "fr": "se soucier de",
+   "es": "preocuparse por",
+   "de": "sich kümmern um"
+  },
+  "同意": {
+   "fr": "être d'accord",
+   "es": "estar de acuerdo",
+   "de": "zustimmen"
+  },
+  "应该": {
+   "fr": "devoir",
+   "es": "deber",
+   "de": "sollen"
+  },
+  "历史": {
+   "fr": "histoire",
+   "es": "historia",
+   "de": "Geschichte"
+  },
+  "文化": {
+   "fr": "culture",
+   "es": "cultura",
+   "de": "Kultur"
+  },
+  "世界": {
+   "fr": "monde",
+   "es": "mundo",
+   "de": "Welt"
+  },
+  "满意": {
+   "fr": "satisfait",
+   "es": "satisfecho",
+   "de": "zufrieden"
+  },
+  "提高": {
+   "fr": "améliorer; augmenter",
+   "es": "mejorar; aumentar",
+   "de": "verbessern; erhöhen"
+  },
+  "电子邮件": {
+   "fr": "e-mail; courriel",
+   "es": "correo electrónico",
+   "de": "E-Mail"
+  },
+  "工程师": {
+   "fr": "ingénieur",
+   "es": "ingeniero",
+   "de": "Ingenieur"
+  },
+  "软件": {
+   "fr": "logiciel",
+   "es": "software",
+   "de": "Software"
+  },
+  "硬件": {
+   "fr": "matériel informatique",
+   "es": "hardware",
+   "de": "Hardware"
+  },
+  "设计": {
+   "fr": "conception; concevoir",
+   "es": "diseño; diseñar",
+   "de": "Design; entwerfen"
+  },
+  "系统": {
+   "fr": "système",
+   "es": "sistema",
+   "de": "System"
+  },
+  "测试": {
+   "fr": "test; tester",
+   "es": "prueba; probar",
+   "de": "Test; testen"
+  },
+  "代码": {
+   "fr": "code",
+   "es": "código",
+   "de": "Code"
+  },
+  "程序": {
+   "fr": "programme",
+   "es": "programa",
+   "de": "Programm"
+  },
+  "数据库": {
+   "fr": "base de données",
+   "es": "base de datos",
+   "de": "Datenbank"
+  },
+  "服务器": {
+   "fr": "serveur",
+   "es": "servidor",
+   "de": "Server"
+  },
+  "网络": {
+   "fr": "réseau; internet",
+   "es": "red; internet",
+   "de": "Netzwerk; Internet"
+  },
+  "漏洞": {
+   "fr": "bogue; faille",
+   "es": "error; vulnerabilidad",
+   "de": "Fehler; Sicherheitslücke"
+  },
+  "部署": {
+   "fr": "déployer",
+   "es": "desplegar",
+   "de": "bereitstellen"
+  },
+  "版本": {
+   "fr": "version",
+   "es": "versión",
+   "de": "Version"
+  },
+  "功能": {
+   "fr": "fonction; fonctionnalité",
+   "es": "función",
+   "de": "Funktion"
+  },
+  "接口": {
+   "fr": "interface; API",
+   "es": "interfaz; API",
+   "de": "Schnittstelle; API"
+  },
+  "调试": {
+   "fr": "déboguer",
+   "es": "depurar",
+   "de": "debuggen"
+  },
+  "架构": {
+   "fr": "architecture",
+   "es": "arquitectura",
+   "de": "Architektur"
+  },
+  "效率": {
+   "fr": "efficacité",
+   "es": "eficiencia",
+   "de": "Effizienz"
+  },
+  "项目": {
+   "fr": "projet",
+   "es": "proyecto",
+   "de": "Projekt"
+  },
+  "商业": {
+   "fr": "commerce; affaires",
+   "es": "negocios; comercio",
+   "de": "Handel; Geschäft"
+  },
+  "客户": {
+   "fr": "client",
+   "es": "cliente",
+   "de": "Kunde"
+  },
+  "合同": {
+   "fr": "contrat",
+   "es": "contrato",
+   "de": "Vertrag"
+  },
+  "市场": {
+   "fr": "marché",
+   "es": "mercado",
+   "de": "Markt"
+  },
+  "价格": {
+   "fr": "prix",
+   "es": "precio",
+   "de": "Preis"
+  },
+  "销售": {
+   "fr": "ventes; vendre",
+   "es": "ventas; vender",
+   "de": "Vertrieb; verkaufen"
+  },
+  "利润": {
+   "fr": "bénéfice",
+   "es": "beneficio",
+   "de": "Gewinn"
+  },
+  "投资": {
+   "fr": "investissement; investir",
+   "es": "inversión; invertir",
+   "de": "Investition; investieren"
+  },
+  "谈判": {
+   "fr": "négociation; négocier",
+   "es": "negociación; negociar",
+   "de": "Verhandlung; verhandeln"
+  },
+  "合作": {
+   "fr": "coopération; coopérer",
+   "es": "cooperación; cooperar",
+   "de": "Zusammenarbeit; zusammenarbeiten"
+  },
+  "会议室": {
+   "fr": "salle de réunion",
+   "es": "sala de reuniones",
+   "de": "Besprechungsraum"
+  },
+  "经理": {
+   "fr": "directeur; responsable",
+   "es": "gerente",
+   "de": "Manager; Leiter"
+  },
+  "出差": {
+   "fr": "partir en déplacement professionnel",
+   "es": "viajar por trabajo",
+   "de": "eine Geschäftsreise machen"
+  },
+  "名片": {
+   "fr": "carte de visite",
+   "es": "tarjeta de visita",
+   "de": "Visitenkarte"
+  },
+  "预算": {
+   "fr": "budget",
+   "es": "presupuesto",
+   "de": "Budget"
+  },
+  "战略": {
+   "fr": "stratégie",
+   "es": "estrategia",
+   "de": "Strategie"
+  },
+  "竞争": {
+   "fr": "concurrence; rivaliser",
+   "es": "competencia; competir",
+   "de": "Wettbewerb; konkurrieren"
+  },
+  "品牌": {
+   "fr": "marque",
+   "es": "marca",
+   "de": "Marke"
+  },
+  "报告": {
+   "fr": "rapport",
+   "es": "informe",
+   "de": "Bericht"
+  },
+  "收入": {
+   "fr": "revenu; chiffre d'affaires",
+   "es": "ingresos",
+   "de": "Einkommen; Umsatz"
+  },
+  "数据": {
+   "fr": "données",
+   "es": "datos",
+   "de": "Daten"
+  },
+  "分析": {
+   "fr": "analyse; analyser",
+   "es": "análisis; analizar",
+   "de": "Analyse; analysieren"
+  },
+  "统计": {
+   "fr": "statistiques",
+   "es": "estadística",
+   "de": "Statistik"
+  },
+  "图表": {
+   "fr": "graphique",
+   "es": "gráfico",
+   "de": "Diagramm"
+  },
+  "趋势": {
+   "fr": "tendance",
+   "es": "tendencia",
+   "de": "Trend"
+  },
+  "平均值": {
+   "fr": "moyenne",
+   "es": "promedio; media",
+   "de": "Durchschnitt; Mittelwert"
+  },
+  "样本": {
+   "fr": "échantillon",
+   "es": "muestra",
+   "de": "Stichprobe"
+  },
+  "模型": {
+   "fr": "modèle",
+   "es": "modelo",
+   "de": "Modell"
+  },
+  "预测": {
+   "fr": "prévision; prédire",
+   "es": "pronóstico; predecir",
+   "de": "Prognose; vorhersagen"
+  },
+  "指标": {
+   "fr": "indicateur",
+   "es": "indicador; métrica",
+   "de": "Kennzahl"
+  },
+  "可视化": {
+   "fr": "visualisation",
+   "es": "visualización",
+   "de": "Visualisierung"
+  },
+  "结果": {
+   "fr": "résultat",
+   "es": "resultado",
+   "de": "Ergebnis"
+  },
+  "百分比": {
+   "fr": "pourcentage",
+   "es": "porcentaje",
+   "de": "Prozentsatz"
+  },
+  "增长": {
+   "fr": "croissance; croître",
+   "es": "crecimiento; crecer",
+   "de": "Wachstum; wachsen"
+  },
+  "相关性": {
+   "fr": "corrélation",
+   "es": "correlación",
+   "de": "Korrelation"
+  },
+  "变量": {
+   "fr": "variable",
+   "es": "variable",
+   "de": "Variable"
+  },
+  "数据集": {
+   "fr": "jeu de données",
+   "es": "conjunto de datos",
+   "de": "Datensatz"
+  },
+  "清洗": {
+   "fr": "nettoyer (des données)",
+   "es": "limpiar (datos)",
+   "de": "(Daten) bereinigen"
+  },
+  "仪表盘": {
+   "fr": "tableau de bord",
+   "es": "panel de control",
+   "de": "Dashboard"
+  },
+  "查询": {
+   "fr": "requête; consulter",
+   "es": "consulta; consultar",
+   "de": "Abfrage; abfragen"
+  }
+ }
+}
